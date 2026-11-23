@@ -3132,5 +3132,49 @@
     "searchUrl": "/index.php?m=search&c=index&a=init&typeid=2&siteid=1&q={{key}}",
     "weight": 0,
     "bookSourceComment": "2026-11-10：用户App反馈校验失败，已隔离。\n2026-10-20本轮：服务器搜索、详情、目录、两个不同章节及网页/分页抽样检查已通过；本轮未在Android客户端重新实测，免费公开样本不代表所有书籍或付费章节。\n历史备注与作者归属：\n"
+  },
+  {
+    "bookSourceComment": "2026-11-23本轮未完成验证，暂退出；非永久停站结论。\n2026-10-20本轮：服务器搜索、详情、目录、两个不同章节及网页/分页抽样检查已通过；本轮未在Android客户端重新实测，免费公开样本不代表所有书籍或付费章节。\n历史备注与作者归属：\n2026-10-11：服务器搜索、详情、目录及两个不同章节抽测；用户于2026-10-11确认本版全部通过阅读App 3.25内校验。\n原备注：2026-09-24 服务器规则引擎抽样验证：搜索、详情、目录及两个章节。尚未在 Android 阅读客户端实测；免费公开章节，不保证所有书籍或付费章节。",
+    "bookSourceGroup": "💐 女频",
+    "bookSourceName": "夜伴书屋",
+    "bookSourceType": 0,
+    "bookSourceUrl": "https://www.yybsw.com#🎃",
+    "bookUrlPattern": "https?://www.ybswu.com/book/\\w+/",
+    "customOrder": 5,
+    "enabled": false,
+    "enabledCookieJar": false,
+    "enabledExplore": false,
+    "header": "{\"User-Agent\": \"Mozilla/5.0 (Linux; Android 9) Mobile Safari/537.36\"}",
+    "lastUpdateTime": 1792505098665,
+    "respondTime": 3941,
+    "ruleBookInfo": {
+      "author": "@get:{a}",
+      "coverUrl": "@get:{c}",
+      "downloadUrls": "@get:{d}\n<js>\nurl=book.origin+result;\njava.ajax(url);\n</js>\n.text-center a.0@href",
+      "init": "@put:{n:\"[property$=book_name]@content\",\na:\"[property$=author]@content\",\nk:\"[property~=category|status|update_time]@content\",\nl:\"[property$=latest_chapter_name]@content\",\ni:\"[property$=description]@content\",\nc:\"[property$=image]@content\",\nd:\".reader-bar a.-1@href\"}",
+      "intro": "@get:{i}",
+      "kind": "@get:{k}",
+      "lastChapter": "@get:{l}",
+      "name": "@get:{n}"
+    },
+    "ruleContent": {
+      "content": "#cont-body@html",
+      "nextContentUrl": ""
+    },
+    "ruleSearch": {
+      "author": "td.1@text",
+      "bookList": "tbody tr",
+      "bookUrl": "a.0@href",
+      "kind": "0",
+      "name": "a.0@text##《|》"
+    },
+    "ruleToc": {
+      "chapterList": "#all-chapter a",
+      "chapterName": "text",
+      "chapterUrl": "href"
+    },
+    "searchUrl": "/plus/search.php?q={{key}}",
+    "weight": 0,
+    "concurrentRate": "1500"
   }
 ]

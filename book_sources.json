@@ -171,50 +171,6 @@
   },
   {
     "bookSourceComment": "2026-10-20本轮：服务器搜索、详情、目录、两个不同章节及网页/分页抽样检查已通过；本轮未在Android客户端重新实测，免费公开样本不代表所有书籍或付费章节。\n历史备注与作者归属：\n2026-10-11：服务器搜索、详情、目录及两个不同章节抽测；用户于2026-10-11确认本版全部通过阅读App 3.25内校验。\n原备注：2026-09-24 服务器规则引擎抽样验证：搜索、详情、目录及两个章节。尚未在 Android 阅读客户端实测；免费公开章节，不保证所有书籍或付费章节。",
-    "bookSourceGroup": "💐 女频",
-    "bookSourceName": "夜伴书屋",
-    "bookSourceType": 0,
-    "bookSourceUrl": "https://www.yybsw.com#🎃",
-    "bookUrlPattern": "https?://www.ybswu.com/book/\\w+/",
-    "customOrder": 5,
-    "enabled": true,
-    "enabledCookieJar": false,
-    "enabledExplore": false,
-    "header": "{\"User-Agent\": \"Mozilla/5.0 (Linux; Android 9) Mobile Safari/537.36\"}",
-    "lastUpdateTime": 1792505098665,
-    "respondTime": 3941,
-    "ruleBookInfo": {
-      "author": "@get:{a}",
-      "coverUrl": "@get:{c}",
-      "downloadUrls": "@get:{d}\n<js>\nurl=book.origin+result;\njava.ajax(url);\n</js>\n.text-center a.0@href",
-      "init": "@put:{n:\"[property$=book_name]@content\",\na:\"[property$=author]@content\",\nk:\"[property~=category|status|update_time]@content\",\nl:\"[property$=latest_chapter_name]@content\",\ni:\"[property$=description]@content\",\nc:\"[property$=image]@content\",\nd:\".reader-bar a.-1@href\"}",
-      "intro": "@get:{i}",
-      "kind": "@get:{k}",
-      "lastChapter": "@get:{l}",
-      "name": "@get:{n}"
-    },
-    "ruleContent": {
-      "content": "#cont-body@html",
-      "nextContentUrl": ""
-    },
-    "ruleSearch": {
-      "author": "td.1@text",
-      "bookList": "tbody tr",
-      "bookUrl": "a.0@href",
-      "kind": "0",
-      "name": "a.0@text##《|》"
-    },
-    "ruleToc": {
-      "chapterList": "#all-chapter a",
-      "chapterName": "text",
-      "chapterUrl": "href"
-    },
-    "searchUrl": "/plus/search.php?q={{key}}",
-    "weight": 0,
-    "concurrentRate": "1500"
-  },
-  {
-    "bookSourceComment": "2026-10-20本轮：服务器搜索、详情、目录、两个不同章节及网页/分页抽样检查已通过；本轮未在Android客户端重新实测，免费公开样本不代表所有书籍或付费章节。\n历史备注与作者归属：\n2026-10-11：服务器搜索、详情、目录及两个不同章节抽测；用户于2026-10-11确认本版全部通过阅读App 3.25内校验。\n原备注：2026-09-24 服务器规则引擎抽样验证：搜索、详情、目录及两个章节。尚未在 Android 阅读客户端实测；免费公开章节，不保证所有书籍或付费章节。",
     "bookSourceGroup": "💠 综合",
     "bookSourceName": "笔趣阁（bqquge.org）",
     "bookSourceType": 0,
@@ -865,6 +821,169 @@
       "updateTime": ""
     },
     "searchUrl": "/modules/article/search.php?searchkey={{key}}",
+    "weight": 0
+  },
+  {
+    "bookSourceComment": "2026-11-23服务器抽样通过，非本轮Android实测；正版仅抽查免费章节。来源：https://github.com/luanmuc/legado-book-sources\n",
+    "bookSourceGroup": "💰 正版",
+    "bookSourceName": "黑岩阅读",
+    "bookSourceType": 0,
+    "bookSourceUrl": "https://www.heiyan.com",
+    "customButton": false,
+    "customOrder": 11,
+    "enabled": true,
+    "enabledCookieJar": true,
+    "enabledExplore": false,
+    "eventListener": false,
+    "exploreUrl": "全部小说::https://www.heiyan.com/web/all/-1/-1/-1/-1/0/{{page}}/100\n免费小说::https://www.heiyan.com/web/all/-1/-1/1/-1/0/{{page}}/100\n收费小说::https://www.heiyan.com/web/all/-1/-1/0/-1/0/{{page}}/100\n完结小说::https://www.heiyan.com/web/all/-1/-1/-1/1/0/{{page}}/100\n连载小说::https://www.heiyan.com/web/all/-1/-1/-1/0/0/{{page}}/100\n悬疑全部::https://www.heiyan.com/web/all/1/-1/-1/-1/0/{{page}}/100\n悬疑免费::https://www.heiyan.com/web/all/1/-1/1/-1/0/{{page}}/100\n悬疑收费::https://www.heiyan.com/web/all/1/-1/0/-1/0/{{page}}/100\n悬疑完结::https://www.heiyan.com/web/all/1/-1/-1/1/0/{{page}}/100\n悬疑连载::https://www.heiyan.com/web/all/1/-1/-1/0/0/{{page}}/100\n历史全部::https://www.heiyan.com/web/all/3/-1/-1/-1/0/{{page}}/100\n历史免费::https://www.heiyan.com/web/all/3/-1/1/-1/0/{{page}}/100\n历史收费::https://www.heiyan.com/web/all/3/-1/0/-1/0/{{page}}/100\n历史完结::https://www.heiyan.com/web/all/3/-1/-1/1/0/{{page}}/100\n历史连载::https://www.heiyan.com/web/all/3/-1/-1/0/0/{{page}}/100\n军事全部::https://www.heiyan.com/web/all/5/-1/-1/-1/0/{{page}}/100\n军事免费::https://www.heiyan.com/web/all/5/-1/1/-1/0/{{page}}/100\n军事收费::https://www.heiyan.com/web/all/5/-1/0/-1/0/{{page}}/100\n军事完结::https://www.heiyan.com/web/all/5/-1/-1/1/0/{{page}}/100\n军事连载::https://www.heiyan.com/web/all/5/-1/-1/0/0/{{page}}/100\n玄幻全部::https://www.heiyan.com/web/all/6/-1/-1/-1/0/{{page}}/100\n玄幻免费::https://www.heiyan.com/web/all/6/-1/1/-1/0/{{page}}/100\n玄幻收费::https://www.heiyan.com/web/all/6/-1/0/-1/0/{{page}}/100\n玄幻完结::https://www.heiyan.com/web/all/6/-1/-1/1/0/{{page}}/100\n玄幻连载::https://www.heiyan.com/web/all/6/-1/-1/0/0/{{page}}/100\n奇幻全部::https://www.heiyan.com/web/all/14/-1/-1/-1/0/{{page}}/100\n奇幻免费::https://www.heiyan.com/web/all/14/-1/1/-1/0/{{page}}/100\n奇幻收费::https://www.heiyan.com/web/all/14/-1/0/-1/0/{{page}}/100\n奇幻完结::https://www.heiyan.com/web/all/14/-1/-1/1/0/{{page}}/100\n奇幻连载::https://www.heiyan.com/web/all/14/-1/-1/0/0/{{page}}/100\n仙侠全部::https://www.heiyan.com/web/all/7/-1/-1/-1/0/{{page}}/100\n仙侠免费::https://www.heiyan.com/web/all/7/-1/1/-1/0/{{page}}/100\n仙侠收费::https://www.heiyan.com/web/all/7/-1/0/-1/0/{{page}}/100\n仙侠完结::https://www.heiyan.com/web/all/7/-1/-1/1/0/{{page}}/100\n仙侠连载::https://www.heiyan.com/web/all/7/-1/-1/0/0/{{page}}/100\n武侠全部::https://www.heiyan.com/web/all/8/-1/-1/-1/0/{{page}}/100\n武侠免费::https://www.heiyan.com/web/all/8/-1/1/-1/0/{{page}}/100\n武侠收费::https://www.heiyan.com/web/all/8/-1/0/-1/0/{{page}}/100\n武侠完结::https://www.heiyan.com/web/all/8/-1/-1/1/0/{{page}}/100\n武侠连载::https://www.heiyan.com/web/all/8/-1/-1/0/0/{{page}}/100\n科幻全部::https://www.heiyan.com/web/all/10/-1/-1/-1/0/{{page}}/100\n科幻免费::https://www.heiyan.com/web/all/10/-1/1/-1/0/{{page}}/100\n科幻收费::https://www.heiyan.com/web/all/10/-1/0/-1/0/{{page}}/100\n科幻完结::https://www.heiyan.com/web/all/10/-1/-1/1/0/{{page}}/100\n科幻连载::https://www.heiyan.com/web/all/10/-1/-1/0/0/{{page}}/100\n游戏全部::https://www.heiyan.com/web/all/9/-1/-1/-1/0/{{page}}/100\n游戏免费::https://www.heiyan.com/web/all/9/-1/1/-1/0/{{page}}/100\n游戏收费::https://www.heiyan.com/web/all/9/-1/0/-1/0/{{page}}/100\n游戏完结::https://www.heiyan.com/web/all/9/-1/-1/1/0/{{page}}/100\n游戏连载::https://www.heiyan.com/web/all/9/-1/-1/0/0/{{page}}/100\n同人全部::https://www.heiyan.com/web/all/16/-1/-1/-1/0/{{page}}/100\n同人免费::https://www.heiyan.com/web/all/16/-1/1/-1/0/{{page}}/100\n同人收费::https://www.heiyan.com/web/all/16/-1/0/-1/0/{{page}}/100\n同人完结::https://www.heiyan.com/web/all/16/-1/-1/1/0/{{page}}/100\n同人连载::https://www.heiyan.com/web/all/16/-1/-1/0/0/{{page}}/100\n社会全部::https://www.heiyan.com/web/all/25/-1/-1/-1/0/{{page}}/100\n社会免费::https://www.heiyan.com/web/all/25/-1/1/-1/0/{{page}}/100\n社会收费::https://www.heiyan.com/web/all/25/-1/0/-1/0/{{page}}/100\n社会完结::https://www.heiyan.com/web/all/25/-1/-1/1/0/{{page}}/100\n社会连载::https://www.heiyan.com/web/all/25/-1/-1/0/0/{{page}}/100\n古言全部::https://www.heiyan.com/web/all/37/-1/-1/-1/0/{{page}}/100\n古言免费::https://www.heiyan.com/web/all/37/-1/1/-1/0/{{page}}/100\n古言收费::https://www.heiyan.com/web/all/37/-1/0/-1/0/{{page}}/100\n古言完结::https://www.heiyan.com/web/all/37/-1/-1/1/0/{{page}}/100\n古言连载::https://www.heiyan.com/web/all/37/-1/-1/0/0/{{page}}/100",
+    "lastUpdateTime": 1769586119817,
+    "loginUrl": "https://www.heiyan.com/accounts/login",
+    "respondTime": 2951,
+    "ruleBookInfo": {
+      "intro": "pre.note@text",
+      "kind": "@css:a:contains(书库)+a@text"
+    },
+    "ruleContent": {
+      "content": "$.chapter.htmlContent"
+    },
+    "ruleExplore": {
+      "author": "tag.a.2@text",
+      "bookList": "#resultDiv tr",
+      "bookUrl": "a.title@href\n##\\d+##https://www.heiyan.com/chapter/$0/##",
+      "coverUrl": "a.title@href\n##\\d+##https://b.heiyanimg.com/book/$0.jpg##",
+      "lastChapter": "a.chapter@text",
+      "name": "a.title@text",
+      "wordCount": "td:eq(3)@text##\\[|\\]"
+    },
+    "ruleSearch": {
+      "author": "authorname##<[^>]+>",
+      "bookList": "data.content[*]",
+      "bookUrl": "https://www.heiyan.com/chapter/{{@json:id}}/",
+      "coverUrl": "https://b.heiyanimg.com/book/{{@json:id}}.jpg",
+      "kind": "sortname",
+      "lastChapter": "lastchaptername",
+      "name": "name##<[^>]+>"
+    },
+    "ruleToc": {
+      "chapterList": "li[id^=chapter]",
+      "chapterName": "a@text",
+      "chapterUrl": "a@href##\\d+$##https://a.heiyan.com/ajax/chapter/content/$0##",
+      "isVip": ".isvip@text",
+      "updateTime": "createdate"
+    },
+    "searchUrl": "https://search.heiyan.com/web/search?queryString={{key}}&page={{page}}",
+    "weight": 0
+  },
+  {
+    "bookSourceGroup": "💠 综合",
+    "bookSourceName": "武侠小说2",
+    "bookSourceType": 0,
+    "bookSourceUrl": "https://www.wuxiayue.com",
+    "customButton": false,
+    "customOrder": 193,
+    "enabled": true,
+    "enabledCookieJar": false,
+    "enabledExplore": false,
+    "eventListener": false,
+    "exploreUrl": "@js:\nvar result = [];\nvar push = (title, url, size) => result.push({\"title\": title,\"url\": url,\"style\": {\"layout_flexGrow\": 1,\"layout_flexBasisPercent\": size}});\nvar tagUrl = source.key+\"/category\";\nvar tag = java.ajax(tagUrl);\nvar tagList = org.jsoup.Jsoup.parse(tag).select(\"ul li.prev a\");\nvar tagSize = 0.4;\npush(\"分类\",null,1);\nfor (var i=0; i < tagList.length; i++) {\nvar title = tagList[i].text();\nvar url = source.key + tagList[i].attr(\"href\") + \"/{{page}}\";\ntitle = String(title).replace(/\\s/g, \"\");\npush(title, url, tagSize);\n}\nvar spaceLength = tagList.length % 2;\nfor (i = 0; i < spaceLength; i++) {\npush(\"{{——}}\", null, tagSize);\n}\nJSON.stringify(result);",
+    "lastUpdateTime": 1787069876282,
+    "respondTime": 8179,
+    "ruleBookInfo": {
+      "coverUrl": "[property$=image]@content",
+      "downloadUrls": ".download-buttons-container@a.-1@href",
+      "intro": ".xx@html&&.jianjie@text",
+      "kind": "[property$=category]@content&&\n[property$=status]@content&&\n[property$=update_time]@content",
+      "lastChapter": "[property$=latest_chapter_name]@content"
+    },
+    "ruleContent": {
+      "content": "#txt@html"
+    },
+    "ruleExplore": {
+      "author": "a.-1@text",
+      "bookList": "ul.xbk",
+      "bookUrl": "a.-2@href",
+      "coverUrl": "img@src",
+      "intro": "span.-1@text",
+      "name": ".xsm@text"
+    },
+    "ruleSearch": {
+      "author": "a.2@text",
+      "bookList": "ul.fk@li",
+      "bookUrl": "a.1@href",
+      "checkKeyWord": "剑来",
+      "name": "a.1@text"
+    },
+    "ruleToc": {
+      "chapterList": ".zxjz.-1@ul@li@a",
+      "chapterName": "text",
+      "chapterUrl": "href"
+    },
+    "searchUrl": "/search,{\n  \"body\": \"submit=&type=articlename&s={{key}}\",\n  \"method\": \"POST\"\n}",
+    "weight": 0,
+    "bookSourceComment": "2026-11-23服务器抽样通过，非本轮Android实测；正版仅抽查免费章节。来源：https://github.com/luanmuc/legado-book-sources\n"
+  },
+  {
+    "bookSourceComment": "2026-11-23服务器抽样通过，非本轮Android实测；正版仅抽查免费章节。来源：https://github.com/luanmuc/legado-book-sources\n",
+    "bookSourceGroup": "💰 正版,💐 女频",
+    "bookSourceName": "言情小说7",
+    "bookSourceType": 0,
+    "bookSourceUrl": "https://www.xs8.cn",
+    "bookUrlPattern": "",
+    "customOrder": 224,
+    "enabled": true,
+    "enabledCookieJar": false,
+    "enabledExplore": false,
+    "exploreUrl": "[\n{\"title\":\"🍀全部🎀分类🍀\",\"url\":\"/category/f1_f1_f1_f1_f1_f1_0_{{page}}\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":1}},\n{\"title\":\"现代言情\",\"url\":\"/category/30020_f1_f1_f1_f1_f1_0_{{page}}\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.26}},\n{\"title\":\"古代言情\",\"url\":\"/category/30013_f1_f1_f1_f1_f1_0_{{page}}\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.26}},\n{\"title\":\"浪漫青春\",\"url\":\"/category/30031_f1_f1_f1_f1_f1_0_{{page}}\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.26}},\n{\"title\":\"玄幻言情\",\"url\":\"/category/30001_f1_f1_f1_f1_f1_0_{{page}}\",\"style\":{\"layout_flexGrow\":1}},\n{\"title\":\"仙侠奇缘\",\"url\":\"/category/30008_f1_f1_f1_f1_f1_0_{{page}}\",\"style\":{\"layout_flexGrow\":1}},\n{\"title\":\"科幻空间\",\"url\":\"/category/30042_f1_f1_f1_f1_f1_0_{{page}}\",\"style\":{\"layout_flexGrow\":1}},\n{\"title\":\"悬疑\",\"url\":\"/category/30036_f1_f1_f1_f1_f1_0_{{page}}\",\"style\":{\"layout_flexBasisPercent\":0.2}},\n{\"title\":\"游戏\",\"url\":\"/category/30050_f1_f1_f1_f1_f1_0_{{page}}\",\"style\":{\"layout_flexBasisPercent\":0.2}},\n{\"title\":\"短篇\",\"url\":\"/category/30083_f1_f1_f1_f1_f1_0_{{page}}\",\"style\":{\"layout_flexBasisPercent\":0.2}},\n{\"title\":\"轻小说\",\"url\":\"/category/30055_f1_f1_f1_f1_f1_0_{{page}}\",\"style\":{\"layout_flexBasisPercent\":0.22}},\n\n{\"title\":\"🎖全部榜单🎖\",\"url\":\"\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":1}},\n{\"title\":\"免费\",\"url\":\"/category/f1_f1_f1_1_f1_f1_0_{{page}}\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.26}},\n{\"title\":\"VIP\",\"url\":\"/category/f1_f1_f1_0_f1_f1_0_{{page}}\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.26}},\n{\"title\":\"风云榜\",\"url\":\"/rank/hxyuepiao?pageNum={{page}}\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.26}},\n{\"title\":\"热销榜\",\"url\":\"/rank/hotsales?pageNum={{page}}\",\"style\":{\"layout_flexGrow\":1}},\n{\"title\":\"新书榜\",\"url\":\"/rank/newbook?pageNum={{page}}\",\"style\":{\"layout_flexGrow\":1}},\n{\"title\":\"周推荐榜\",\"url\":\"/rank/recom?pageNum={{page}}\",\"style\":{\"layout_flexGrow\":1}},\n{\"title\":\"完本榜\",\"url\":\"/rank/finish?pageNum={{page}}\",\"style\":{\"layout_flexGrow\":1}},\n{\"title\":\"点击榜\",\"url\":\"/rank/click?pageNum={{page}}\",\"style\":{\"layout_flexGrow\":1}},\n{\"title\":\"收藏榜\",\"url\":\"/rank/collect?pageNum={{page}}\",\"style\":{\"layout_flexGrow\":1}}\n]\n",
+    "header": "",
+    "lastUpdateTime": 0,
+    "loginUrl": "https://ptlogin.yuewen.com/login",
+    "respondTime": 1285,
+    "ruleBookInfo": {
+      "author": "[property=\"og:novel:author\"]@content",
+      "coverUrl": "[property=\"og:image\"]@content",
+      "downloadUrls": "",
+      "intro": "[property=\"og:description\"]@content",
+      "kind": "meta[property~=category|status|update_time]@content",
+      "lastChapter": "[property=\"og:novel:latest_chapter_name\"]@content",
+      "name": "[property=\"og:novel:book_name\"]@content",
+      "tocUrl": "text.目录@href",
+      "wordCount": "[class~=word_num|words|number]@text"
+    },
+    "ruleContent": {
+      "content": "[class~=content|article]@html",
+      "nextContentUrl": "text.下一页@href",
+      "replaceRegex": ""
+    },
+    "ruleExplore": {
+      "author": "",
+      "bookList": "",
+      "bookUrl": "",
+      "coverUrl": "",
+      "intro": "",
+      "kind": "",
+      "lastChapter": "",
+      "name": "",
+      "wordCount": ""
+    },
+    "ruleSearch": {
+      "author": "a[class=\"name default\"]@text||a[class=\"default\"]@text",
+      "bookList": ".book-img-text>ul@li||div[class=\"right-book-list\"]>ul>li",
+      "bookUrl": "##<a.*?href=\"([^\"]+)\"##$1###",
+      "checkKeyWord": "",
+      "coverUrl": "##<img.*?src=\"([^\"]+)\"##$1###",
+      "intro": "[class~=intro]@text",
+      "kind": "p[class=\"author\"]>a.-1@text&&p[class=\"author\"]>span.-1@text&&p[class=\"update\"]>span.-1@text",
+      "lastChapter": "p[class=\"update\"]>a.0@text",
+      "name": "h4@text||div[class=\"book-img\"]>a.0@text",
+      "wordCount": "span[class=\"blue\"]@text"
+    },
+    "ruleToc": {
+      "chapterList": "div[class=\"volume\"]:gt(0)>ul[class=\"cf\"]@li",
+      "chapterName": "a@text",
+      "chapterUrl": "a@href",
+      "nextTocUrl": ""
+    },
+    "searchUrl": "https://www.xs8.cn/so/{{key}}",
     "weight": 0
   }
 ]
