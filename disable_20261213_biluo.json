@@ -1,0 +1,50 @@
+[
+  {
+    "bookSourceGroup": "💠 综合",
+    "bookSourceName": "壁落小说",
+    "bookSourceType": 0,
+    "bookSourceUrl": "https://wap.biquluo.la/",
+    "customButton": false,
+    "customOrder": 25,
+    "enabled": false,
+    "enabledCookieJar": true,
+    "enabledExplore": false,
+    "eventListener": false,
+    "exploreUrl": "[{\"title\":\"玄幻小说\",\"url\":\"https://www.biquluo.info/xiaoshuodaquan/1.html\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},{\"title\":\"仙侠小说\",\"url\":\"https://www.biquluo.info/xiaoshuodaquan/2.html\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},{\"title\":\"都市小说\",\"url\":\"https://www.biquluo.info/xiaoshuodaquan/3.html\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},{\"title\":\"历史小说\",\"url\":\"https://www.biquluo.info/xiaoshuodaquan/4.html\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},{\"title\":\"网游小说\",\"url\":\"https://www.biquluo.info/xiaoshuodaquan/5.html\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},{\"title\":\"科幻小说\",\"url\":\"https://www.biquluo.info/xiaoshuodaquan/6.html\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},{\"title\":\"灵异小说\",\"url\":\"https://www.biquluo.info/xiaoshuodaquan/7.html\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},{\"title\":\"其它小说\",\"url\":\"https://www.biquluo.info/xiaoshuodaquan/8.html\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}}]",
+    "lastUpdateTime": 1797165259766,
+    "respondTime": 10816,
+    "ruleBookInfo": {
+      "author": "//p[1]/a/text()",
+      "coverUrl": "//div[@id='fmimg']/img/@src",
+      "intro": "//div[@id='intro']/text()",
+      "kind": "//div[@id='info']/p[3]/text()",
+      "lastChapter": "//div[@id='info']/p[4]/a/text()",
+      "wordCount": ""
+    },
+    "ruleContent": {
+      "content": "//div[@id='content']/text()",
+      "title": "//h1/text()"
+    },
+    "ruleExplore": {
+      "bookList": "//div[@class='novellist']/ul/li",
+      "bookUrl": "/a/@href",
+      "name": "/a/text()"
+    },
+    "ruleSearch": {
+      "author": "/span[3]/a/text()",
+      "bookList": "//div[@class=\"novelslist2\"]/ul/li[position() > 1]",
+      "bookUrl": "/span[2]/a/@href",
+      "kind": "/span[5]/text()",
+      "lastChapter": "/span[4]/a/text()",
+      "name": "/span[2]/a/text()"
+    },
+    "ruleToc": {
+      "chapterList": "//div[@id='list']/dl/dd[position()>=13]",
+      "chapterName": "/a/text()",
+      "chapterUrl": "/a/@href"
+    },
+    "searchUrl": "https://www.biquluo.info/search.html?name={{key}}",
+    "weight": 0,
+    "bookSourceComment": "2026-12-13 用户反馈网站失效，搜索复测未通过。\n2026-12-13 服务器抽样通过，未在 Android 复测。来源 https://github.com/luanmuc/legado-book-sources\n"
+  }
+]

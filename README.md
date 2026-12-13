@@ -1,14 +1,14 @@
 # 阅读 3.0 分组书源
 
-2026-12-13 保留 21 条，新增 9 条，合计 **30 条**通过本轮服务器抽检。已达到 30 条目标。新增 就爱读小说网、御宅屋、吉内斯小说、壁落小说、全本小说网（wanbenxs.cc）、开心文学、156中文网、酷书阁、菠萝包轻小说。其中酷书阁为重新收录。本轮未移除旧源，无需导入新的停用补丁。
+2026-12-13 根据用户反馈移除壁落小说，同时隔离 biquluo.la 和 biquluo.info。搜索复测返回 HTTP 301，未得到有效结果。补入天天看小说（繁），仍为 30 条。累计隔离 59 条。
 
-[导入固定订阅](https://raw.githubusercontent.com/chaowushang/legado/main/book_sources.json) · [累计停用文件](https://raw.githubusercontent.com/chaowushang/legado/main/disable_reported_sources.json)
+已有旧源的用户请先导入[壁落小说停用补丁](https://raw.githubusercontent.com/chaowushang/legado/main/disable_20261213_biluo.json)，覆盖同地址书源并确认已关闭，再刷新[固定订阅](https://raw.githubusercontent.com/chaowushang/legado/main/book_sources.json)。新用户直接导入订阅即可。另有[累计停用文件](https://raw.githubusercontent.com/chaowushang/legado/main/disable_reported_sources.json)。
 
-本轮检查了 140 条候选规则（含上轮重试）。夜天连看首次没有响应，重试通过。酷书阁曾因服务器复测未完成而暂时退出，本次使用新规则复核通过，已从累计停用文件移除。此前用户反馈失败的 58 条书源继续隔离。
+本次复查壁落小说和 13 条候选。天天看小说（繁）通过搜索、详情、目录和两章正文抽查，原作者提示部分网络可能无法访问。其余 29 条保留当日早前检查结果。
 
 ## 当前书源
 
-|名称|分组|本轮服务器检查|
+|名称|分组|服务器抽检|
 |---|---|---|
 |话本·公开章节|💰 正版,💐 女频|已通过|
 |阅友小说|🎉 精选|已通过|
@@ -34,14 +34,14 @@
 |就爱读小说网|💠 综合|已通过|
 |御宅屋|💠 综合|已通过|
 |吉内斯小说|💠 综合|已通过|
-|壁落小说|💠 综合|已通过|
+|天天看小说（繁）|💠 综合|已通过|
 |全本小说网（wanbenxs.cc）|💠 综合|已通过|
 |开心文学|💠 综合|已通过|
 |156中文网|💠 综合|已通过|
 |酷书阁|💠 综合|已通过|
 |菠萝包轻小说|💰 正版,⭐️ API|已通过|
 
-逐条检查搜索、详情、目录开头、两个不同章节和可见分页。仅抽查公开章节，未在 Android 阅读 App 上复测。不同网络下的访问结果可能有差异。
+逐条检查搜索、详情、目录开头、两个不同章节和可见分页。仅抽查公开章节，未在 Android 阅读 App 上复测。
 
 ## 维护与来源
 

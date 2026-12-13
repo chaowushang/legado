@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-10T13:36:24.711Z",
-  "count": 58,
+  "generatedAt": "2026-12-13T12:34:19.758Z",
+  "count": 59,
   "appVersion": "3.25",
   "network": "未确认，截图显示Wi-Fi图标",
   "policy": "用户App失败反馈优先。服务器通过不得自动解除隔离；需要明确修复与App复测。",
@@ -11,7 +11,9 @@
     "wap.pingshuku.com",
     "biquge.info",
     "8xiaoshuo.net",
-    "txtshuku.info"
+    "txtshuku.info",
+    "biquluo.la",
+    "biquluo.info"
   ],
   "sources": [
     {
@@ -2042,6 +2044,25 @@
           ]
         }
       }
+    },
+    {
+      "name": "壁落小说",
+      "url": "https://wap.biquluo.la/",
+      "reportedDate": "2026-12-13",
+      "reason": "用户报告网站检测失效，未提供具体客户端报错",
+      "status": "quarantined_app_report",
+      "serverRecheck": {
+        "checkedAt": "2026-12-13T12:32:26.384Z",
+        "phases": {
+          "search": "error"
+        },
+        "httpStatus": 301,
+        "reason": "搜索重定向后未获得有效结果，不能据此认定永久停站。"
+      },
+      "relatedHosts": [
+        "biquluo.la",
+        "biquluo.info"
+      ]
     }
   ],
   "screenshotSupplement": [
@@ -2056,7 +2077,7 @@
   ],
   "originalExportCount": 37,
   "originalExportUrl": "https://shuyuan.mgz6.com/shuyuan/17235649f0310826b7ad16dc0c67b429.json",
-  "countDefinition": "累计用户反馈隔离条目：10月11日导出JSON的37条，加10月20日截图中的8条；不将截图视为完整导出清单。",
+  "countDefinition": "累计用户反馈隔离记录，以 sources 数组为准，关联域名不重复计数。",
   "latestScreenshotFeedback": {
     "reportedDate": "2026-10-20",
     "visibleFailedCount": 8,
@@ -2065,10 +2086,8 @@
     "networkComparisonProvided": false
   },
   "latestFeedback": {
-    "reportedDate": "2026-11-10",
-    "type": "two_user_screenshots",
-    "visibleUniqueCount": 13,
-    "reportedSelectionCount": 13,
-    "remainingSourcesPassed": null
+    "reportedDate": "2026-12-13",
+    "type": "user_message",
+    "name": "壁落小说"
   }
 }

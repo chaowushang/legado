@@ -1,16 +1,17 @@
 {
-  "generatedAt": "2026-12-13T12:23:23.004Z",
-  "scope": "服务器抽样检查搜索、详情、目录开头、两个不同章节和可见分页。未复测 Android 客户端。",
+  "generatedAt": "2026-12-13T12:34:19.758Z",
+  "scope": "本次增量复查失效源与13个候选，29条沿用同日早前的服务器检查。未进行新一轮 Android 整体验证。",
   "summary": {
     "active": 30,
     "target": 30,
     "shortfall": 0,
+    "retained": 29,
+    "new": 1,
+    "removed": 1,
+    "candidatesChecked": 13,
+    "cumulativeUserQuarantined": 59,
     "serverSamplePassed": 30,
-    "retained": 21,
-    "new": 9,
-    "removed": 0,
-    "cumulativeUserQuarantined": 58,
-    "candidatesChecked": 140
+    "recheckedActiveThisPatch": 1
   },
   "sources": [
     {
@@ -1691,9 +1692,11 @@
       ]
     },
     {
-      "name": "壁落小说",
-      "url": "https://wap.biquluo.la/",
-      "checkedAt": "2026-12-13T12:16:57.060Z",
+      "name": "天天看小说（繁）",
+      "url": "https://ttks.tw/",
+      "sourceSha256": "7fc6ea5fc3fd3fc0d6044bf98fb6d626aeb782199b17d3ac65e446676196814f",
+      "testedRuleSha256": "f53411ad5e1e685ffd33b2d51437f26f6466f3959a81fd856be15d8dac3bd3da",
+      "checkedAt": "2026-12-13T12:32:26.470Z",
       "status": "server_sample_passed",
       "phases": {
         "search": "success",
@@ -1703,51 +1706,52 @@
       },
       "engineStatus": "anonymous_candidate",
       "keyword": "我的",
-      "sourceSha256": "8b1cc222e329895e603ad612f063c44f336bc79825351083ffc6793a1e42f49e",
-      "testedRuleSha256": "795bcfffc0e50c8f8ea1eb253cce3d16b921472b93c5cc7ad4ff1ae6ad3ff82a",
-      "androidVerifiedThisRound": false,
-      "chapterCount": 69,
+      "chapterCount": 136,
       "firstTitles": [
-        "第1章 五星差评的开局",
-        "第2章 离谱的数据面板",
-        "第3章 太阳神瞳到手",
-        "第4章 真假“太阳之子”",
-        "第5章 妖兽都市"
+        "第1章 卡特亞家都是寶啊！",
+        "第2章 血焚：三拳打不死算炸單！",
+        "第3章 升華之路",
+        "第4章 君王和君主",
+        "第5章 我們聯合！"
       ],
       "contentLengths": [
-        2236,
-        2088
+        2641,
+        3868
       ],
       "requests": [
         {
           "phase": "toc",
-          "url": "https://www.biquluo.la/186/186933/",
-          "effectiveUrl": "https://www.biquluo.la/186/186933/",
+          "url": "https://ttks.tw/novel/chapters/wodemeimeibukenengshixieshenshenshua/index.html",
+          "effectiveUrl": "https://ttks.tw/novel/chapters/wodemeimeibukenengshixieshenshenshua/index.html",
           "httpStatus": 200,
           "nextPageLinks": [],
           "hasPaginationRule": false,
-          "bodySha256": "fc7a60291c3d6abd2bdb9c5d97ef1a77afb6aa6b5c0d7859cc8af03b58974242"
+          "bodySha256": "8c131f236d2867748058381a00053721bccfe34ca9532e3492dfedf9939a1f30"
         },
         {
           "phase": "content",
-          "url": "https://www.biquluo.la/186/186933/70851320.html",
-          "effectiveUrl": "https://www.biquluo.la/186/186933/70851320.html",
+          "url": "https://ttks.tw/novel/chapters/wodemeimeibukenengshixieshenshenshua/1.html",
+          "effectiveUrl": "https://ttks.tw/novel/chapters/wodemeimeibukenengshixieshenshenshua/1.html",
           "httpStatus": 200,
           "nextPageLinks": [],
           "hasPaginationRule": false,
-          "bodySha256": "af4dadb6fb417e683ee1861bb16a4ce1dc513b52a8dc97793d2506efad7d4d3b"
+          "bodySha256": "55081d1ba143ee17b58cb0dcb0dd742375c127a263fc242a60808d13d14c9772"
         },
         {
           "phase": "content",
-          "url": "https://www.biquluo.la/186/186933/70851321.html",
-          "effectiveUrl": "https://www.biquluo.la/186/186933/70851321.html",
+          "url": "https://ttks.tw/novel/chapters/wodemeimeibukenengshixieshenshenshua/2.html",
+          "effectiveUrl": "https://ttks.tw/novel/chapters/wodemeimeibukenengshixieshenshenshua/2.html",
           "httpStatus": 200,
           "nextPageLinks": [],
           "hasPaginationRule": false,
-          "bodySha256": "2a99da75fbd2cf9cb1e8708484d629da3e365b2602d6dc566f44077d8d418120"
+          "bodySha256": "532c7fa67213366549b0016929c7a5d874c5af99f1debba49c2b1299690278aa"
         }
       ],
-      "paginationFollowups": []
+      "paginationFollowups": [],
+      "androidVerifiedThisRound": false,
+      "notes": [
+        "第一章下一章链接对应第二章，未发现同章分页。上游提示网络限制。"
+      ]
     },
     {
       "name": "全本小说网（wanbenxs.cc）",
@@ -2192,1685 +2196,1907 @@
   ],
   "candidateAudit": [
     {
-      "name": "红袖添香",
-      "url": "https://hongxiua.com",
-      "checkedAt": "2026-12-13T12:13:11.962Z",
+      "name": "幻梦轻小",
+      "url": "https://www.huanmengacg.com",
+      "checkedAt": "2026-12-13T12:32:26.553Z",
       "phases": {
         "search": "error"
       },
-      "status": "network_inconclusive",
-      "variant": "upstream",
-      "index": 3
+      "status": "access_restricted"
     },
     {
-      "name": "笔趣阁81",
-      "url": "https://m.bqg6.xyz",
-      "checkedAt": "2026-12-13T12:13:12.053Z",
+      "name": "得奇小说1",
+      "url": "https://www.deqitxt.com",
+      "checkedAt": "2026-12-13T12:32:39.007Z",
+      "phases": {
+        "search": "error"
+      },
+      "status": "network_inconclusive"
+    },
+    {
+      "name": "开心文学1",
+      "url": "https://www.kxdu.net",
+      "checkedAt": "2026-12-13T12:32:26.632Z",
       "phases": {
         "search": "success",
         "detail": "success",
         "toc": "success",
         "content": "success"
       },
-      "status": "quality_review",
-      "variant": "upstream",
-      "index": 91
+      "status": "duplicate_target"
     },
     {
-      "name": "笔趣阁94",
-      "url": "https://m.qbiqus.com",
-      "checkedAt": "2026-12-13T12:13:12.146Z",
+      "name": "得奇小说4",
+      "url": "https://www.deqixs.com",
+      "checkedAt": "2026-12-13T12:32:46.217Z",
       "phases": {
         "search": "error"
       },
-      "status": "empty_result",
-      "variant": "upstream",
-      "index": 104
-    },
-    {
-      "name": "笔趣阁133",
-      "url": "https://www.biqugesk.org",
-      "checkedAt": "2026-12-13T12:13:12.219Z",
-      "phases": {
-        "search": "error"
-      },
-      "status": "network_inconclusive",
-      "variant": "upstream",
-      "index": 143
-    },
-    {
-      "name": "笔趣阁146",
-      "url": "https://www.bqg6.com/",
-      "checkedAt": "2026-12-13T12:13:19.536Z",
-      "phases": {
-        "search": "error"
-      },
-      "status": "network_inconclusive",
-      "variant": "upstream",
-      "index": 156
-    },
-    {
-      "name": "笔趣阁159",
-      "url": "https://www.mianfeixiaoshuoyueduwang.com/",
-      "checkedAt": "2026-12-13T12:13:21.533Z",
-      "phases": {
-        "search": "error"
-      },
-      "status": "network_inconclusive",
-      "variant": "upstream",
-      "index": 169
-    },
-    {
-      "name": "笔趣阁172",
-      "url": "https://www.xbiquge.la/",
-      "checkedAt": "2026-12-13T12:13:29.212Z",
-      "phases": {
-        "search": "error"
-      },
-      "status": "network_inconclusive",
-      "variant": "upstream",
-      "index": 182
-    },
-    {
-      "name": "笔趣阁185",
-      "url": "https://www.yuanzunxs.cc/",
-      "checkedAt": "2026-12-13T12:13:33.193Z",
-      "phases": {
-        "search": "error"
-      },
-      "status": "unconfirmed",
-      "variant": "upstream",
-      "index": 195
-    },
-    {
-      "name": "修小说书",
-      "url": "https://kuaiapi.jiaston.com",
-      "checkedAt": "2026-12-13T12:13:36.934Z",
-      "phases": {
-        "search": "error"
-      },
-      "status": "unconfirmed",
-      "variant": "upstream",
-      "index": 215
-    },
-    {
-      "name": "三五中文2",
-      "url": "https://www.xkushu.com",
-      "checkedAt": "2026-12-13T12:13:43.107Z",
-      "phases": {
-        "search": "error"
-      },
-      "status": "rule_or_engine_error",
-      "variant": "upstream",
-      "index": 275
-    },
-    {
-      "name": "中华诗词",
-      "url": "https://m.zhonghuashici.com/",
-      "checkedAt": "2026-12-13T12:13:43.199Z",
-      "phases": {
-        "search": "success",
-        "detail": "success",
-        "toc": "success",
-        "content": "success"
-      },
-      "status": "insufficient_chapters",
-      "variant": "upstream",
-      "index": 290
-    },
-    {
-      "name": "乐文小说5",
-      "url": "https://wap.maxreader.net",
-      "checkedAt": "2026-12-13T12:13:43.566Z",
-      "phases": {
-        "search": "error"
-      },
-      "status": "network_inconclusive",
-      "variant": "upstream",
-      "index": 310
-    },
-    {
-      "name": "五五读书2",
-      "url": "https://www.changduzw.com",
-      "checkedAt": "2026-12-13T12:13:45.993Z",
-      "phases": {
-        "search": "error"
-      },
-      "status": "network_inconclusive",
-      "variant": "upstream",
-      "index": 395
-    },
-    {
-      "name": "亿软小说4",
-      "url": "https://m.yruan.com",
-      "checkedAt": "2026-12-13T12:13:48.445Z",
-      "phases": {
-        "search": "error"
-      },
-      "status": "network_inconclusive",
-      "variant": "upstream",
-      "index": 410
-    },
-    {
-      "name": "俊逸小说2",
-      "url": "https://www.maoduxs.com",
-      "checkedAt": "2026-12-13T12:14:04.744Z",
-      "phases": {
-        "search": "error"
-      },
-      "status": "network_inconclusive",
-      "variant": "upstream",
-      "index": 430
-    },
-    {
-      "name": "免费小说3",
-      "url": "https://www.jucewu.com",
-      "checkedAt": "2026-12-13T12:14:14.322Z",
-      "phases": {
-        "search": "error"
-      },
-      "status": "empty_result",
-      "variant": "upstream",
-      "index": 435
-    },
-    {
-      "name": "全本小说16",
-      "url": "https://www.qbxsb.com",
-      "checkedAt": "2026-12-13T12:14:17.316Z",
-      "phases": {
-        "search": "error"
-      },
-      "status": "empty_result",
-      "variant": "upstream",
-      "index": 460
-    },
-    {
-      "name": "全本小说21",
-      "url": "https://www.wanbenxs.cc",
-      "checkedAt": "2026-12-13T12:14:18.951Z",
-      "phases": {
-        "search": "success",
-        "detail": "success",
-        "toc": "success",
-        "content": "success"
-      },
-      "status": "quality_review",
-      "variant": "upstream",
-      "index": 465
-    },
-    {
-      "name": "八一中文8",
-      "url": "https://www.bayiwxw.com/",
-      "checkedAt": "2026-12-13T12:14:19.137Z",
-      "phases": {
-        "search": "error"
-      },
-      "status": "access_restricted",
-      "variant": "upstream",
-      "index": 475
-    },
-    {
-      "name": "半夏小说2",
-      "url": "https://www.xbanxia.cc/",
-      "checkedAt": "2026-12-13T12:14:21.076Z",
-      "phases": {
-        "search": "error"
-      },
-      "status": "access_restricted",
-      "variant": "upstream",
-      "index": 505
-    },
-    {
-      "name": "国学经典",
-      "url": "https://guoxue.wunpu.com/",
-      "checkedAt": "2026-12-13T12:14:25.269Z",
-      "phases": {
-        "search": "error"
-      },
-      "status": "access_restricted",
-      "variant": "upstream",
-      "index": 575
-    },
-    {
-      "name": "地缘小说",
-      "url": "https://www.jubu.cc",
-      "checkedAt": "2026-12-13T12:14:31.876Z",
-      "phases": {
-        "search": "error"
-      },
-      "status": "empty_result",
-      "variant": "upstream",
-      "index": 580
-    },
-    {
-      "name": "塔读网站",
-      "url": "https://www.tadu.com/",
-      "checkedAt": "2026-12-13T12:14:32.180Z",
-      "phases": {
-        "search": "success",
-        "detail": "success",
-        "toc": "success",
-        "content": "error"
-      },
-      "status": "insufficient_chapters",
-      "variant": "upstream",
-      "index": 585
-    },
-    {
-      "name": "夜伴书屋2",
-      "url": "https://www.yeban360.com/",
-      "checkedAt": "2026-12-13T12:14:34.432Z",
-      "phases": {
-        "search": "error"
-      },
-      "status": "empty_result",
-      "variant": "upstream",
-      "index": 595
-    },
-    {
-      "name": "大白小说",
-      "url": "https://www.dabaipc.com",
-      "checkedAt": "2026-12-13T12:14:37.101Z",
-      "phases": {
-        "search": "error"
-      },
-      "status": "empty_result",
-      "variant": "upstream",
-      "index": 610
-    },
-    {
-      "name": "天域小说5",
-      "url": "https://www.tycqxs.com/",
-      "checkedAt": "2026-12-13T12:14:46.214Z",
-      "phases": {
-        "search": "error"
-      },
-      "status": "network_inconclusive",
-      "variant": "upstream",
-      "index": 625
-    },
-    {
-      "name": "天域小说10",
-      "url": "https://www.zmccx.com/",
-      "checkedAt": "2026-12-13T12:14:50.023Z",
-      "phases": {
-        "search": "error"
-      },
-      "status": "network_inconclusive",
-      "variant": "upstream",
-      "index": 630
+      "status": "access_restricted"
     },
     {
       "name": "天天小说2",
       "url": "https://ttks.tw/",
-      "checkedAt": "2026-12-13T12:14:56.703Z",
+      "checkedAt": "2026-12-13T12:32:26.470Z",
       "phases": {
         "search": "success",
         "detail": "success",
         "toc": "success",
         "content": "success"
       },
-      "status": "network_dependency",
-      "variant": "upstream",
-      "index": 635
+      "status": "selected"
     },
     {
-      "name": "天空书屋",
-      "url": "https://m.tkshuw.com",
-      "checkedAt": "2026-12-13T12:14:58.050Z",
+      "name": "得间男生",
+      "url": "https://m.idejian.com/nansheng",
+      "checkedAt": "2026-12-13T12:32:49.701Z",
       "phases": {
         "search": "error"
       },
-      "status": "rule_or_engine_error",
-      "variant": "upstream",
-      "index": 640
+      "status": "unconfirmed"
     },
     {
-      "name": "奇书网书5",
-      "url": "https://www.qishuta.la/",
-      "checkedAt": "2026-12-13T12:14:59.850Z",
+      "name": "思路客书3",
+      "url": "https://www.rucedu.net/",
+      "checkedAt": "2026-12-13T12:32:51.796Z",
       "phases": {
         "search": "error"
       },
-      "status": "network_inconclusive",
-      "variant": "upstream",
-      "index": 650
+      "status": "unconfirmed"
     },
     {
-      "name": "女生文学",
-      "url": "https://www.dmx5.cc",
-      "checkedAt": "2026-12-13T12:15:00.212Z",
+      "name": "择日小说",
+      "url": "https://www.zrfsxs.com/",
+      "checkedAt": "2026-12-13T12:32:52.172Z",
       "phases": {
         "search": "error"
       },
-      "status": "empty_result",
-      "variant": "upstream",
-      "index": 660
+      "status": "unconfirmed"
     },
     {
-      "name": "字码小说",
-      "url": "https://zmhxs.com",
-      "checkedAt": "2026-12-13T12:15:09.933Z",
+      "name": "文学作品",
+      "url": "https://www.wxzpyd.com",
+      "checkedAt": "2026-12-13T12:32:59.502Z",
       "phases": {
         "search": "error"
       },
-      "status": "unconfirmed",
-      "variant": "upstream",
-      "index": 665
+      "status": "network_inconclusive"
     },
     {
-      "name": "完本小说1",
-      "url": "https://www.finalbooks.work",
-      "checkedAt": "2026-12-13T12:15:11.847Z",
-      "status": "rule_or_engine_error",
-      "variant": "upstream",
-      "index": 670
-    },
-    {
-      "name": "完本阁书",
-      "url": "https://www.ghost580.com",
-      "checkedAt": "2026-12-13T12:15:12.855Z",
+      "name": "无极小说3",
+      "url": "https://ajnnan.com",
+      "checkedAt": "2026-12-13T12:33:03.500Z",
       "phases": {
         "search": "error"
       },
-      "status": "network_inconclusive",
-      "variant": "upstream",
-      "index": 675
+      "status": "network_inconclusive"
     },
     {
-      "name": "小说书库3",
-      "url": "https://www.xs177.com",
-      "checkedAt": "2026-12-13T12:15:20.249Z",
+      "name": "无错小说3",
+      "url": "https://www.quledu.com/",
+      "checkedAt": "2026-12-13T12:33:09.096Z",
       "phases": {
         "search": "error"
       },
-      "status": "network_inconclusive",
-      "variant": "upstream",
-      "index": 700
+      "status": "unconfirmed"
     },
     {
-      "name": "小说屋书2",
-      "url": "https://www.xiaoshuo5.com",
-      "checkedAt": "2026-12-13T12:15:29.283Z",
-      "status": "access_restricted",
-      "variant": "upstream",
-      "index": 710
-    },
-    {
-      "name": "小说狂人",
-      "url": "https://czbooks.net/",
-      "checkedAt": "2026-12-13T12:15:33.907Z",
-      "status": "network_inconclusive",
-      "variant": "upstream",
-      "index": 715
-    },
-    {
-      "name": "小说网书9",
-      "url": "https://www.00xiaoshuo.net/",
-      "checkedAt": "2026-12-13T12:15:43.442Z",
-      "phases": {
-        "search": "error"
-      },
-      "status": "access_restricted",
-      "variant": "upstream",
-      "index": 725
-    },
-    {
-      "name": "少年小说1",
-      "url": "https://www.snxs.org",
-      "checkedAt": "2026-12-13T12:15:49.350Z",
-      "phases": {
-        "search": "success",
-        "detail": "success",
-        "toc": "error"
-      },
-      "status": "empty_result",
-      "variant": "upstream",
-      "index": 740
-    },
-    {
-      "name": "就爱文学4",
-      "url": "https://m.92wx.la",
-      "checkedAt": "2026-12-13T12:15:52.006Z",
-      "phases": {
-        "search": "error"
-      },
-      "status": "network_inconclusive",
-      "variant": "upstream",
-      "index": 745
-    },
-    {
-      "name": "就爱读小4",
-      "url": "https://m.w2dxs.net",
-      "checkedAt": "2026-12-13T12:15:55.988Z",
-      "phases": {
-        "search": "success",
-        "detail": "success",
-        "toc": "success",
-        "content": "success"
-      },
-      "status": "selected",
-      "variant": "upstream",
-      "index": 750
-    },
-    {
-      "name": "希冀小说",
-      "url": "https://m.xi-ji.com",
-      "checkedAt": "2026-12-13T12:15:57.684Z",
-      "phases": {
-        "search": "error"
-      },
-      "status": "unconfirmed",
-      "variant": "upstream",
-      "index": 755
-    },
-    {
-      "name": "开心文学2",
-      "url": "https://www.kxwx.org",
-      "checkedAt": "2026-12-13T12:16:09.366Z",
-      "phases": {
-        "search": "success",
-        "detail": "success",
-        "toc": "success",
-        "content": "success"
-      },
-      "status": "non_chapter_preface",
-      "variant": "upstream",
-      "index": 780
-    },
-    {
-      "name": "得奇小说2",
-      "url": "https://www.deqixs.cc/",
-      "checkedAt": "2026-12-13T12:16:19.207Z",
-      "phases": {
-        "search": "error"
-      },
-      "status": "network_inconclusive",
-      "variant": "upstream",
-      "index": 785
-    },
-    {
-      "name": "御书屋网",
-      "url": "https://m.wmp8.com",
-      "checkedAt": "2026-12-13T12:16:22.791Z",
-      "phases": {
-        "search": "success",
-        "detail": "success",
-        "toc": "error"
-      },
-      "status": "empty_result",
-      "variant": "upstream",
-      "index": 795
-    },
-    {
-      "name": "御宅屋书3",
-      "url": "https://m.ibbxs.com/",
-      "checkedAt": "2026-12-13T12:16:28.161Z",
-      "phases": {
-        "search": "success",
-        "detail": "success",
-        "toc": "success",
-        "content": "success"
-      },
-      "status": "selected",
-      "variant": "upstream",
-      "index": 800
-    },
-    {
-      "name": "微风小说",
-      "url": "https://www.wfxs.tw/",
-      "checkedAt": "2026-12-13T12:16:31.698Z",
-      "phases": {
-        "search": "error"
-      },
-      "status": "empty_result",
-      "variant": "upstream",
-      "index": 805
-    },
-    {
-      "name": "恐怖读书",
-      "url": "https://www.kbdushu.com",
-      "checkedAt": "2026-12-13T12:16:39.518Z",
-      "phases": {
-        "search": "error"
-      },
-      "status": "empty_result",
-      "variant": "upstream",
-      "index": 840
-    },
-    {
-      "name": "悟空看书",
-      "url": "https://www.wkxs.net/",
-      "checkedAt": "2026-12-13T12:16:41.234Z",
-      "phases": {
-        "search": "error"
-      },
-      "status": "network_inconclusive",
-      "variant": "upstream",
-      "index": 845
-    },
-    {
-      "name": "手机小说8",
-      "url": "https://www.shoujixs.com",
-      "checkedAt": "2026-12-13T12:16:43.737Z",
-      "phases": {
-        "search": "error"
-      },
-      "status": "empty_result",
-      "variant": "upstream",
-      "index": 865
-    },
-    {
-      "name": "搜小说网",
-      "url": "https://wap.sou78.com",
-      "checkedAt": "2026-12-13T12:16:46.079Z",
-      "phases": {
-        "search": "error"
-      },
-      "status": "network_inconclusive",
-      "variant": "upstream",
-      "index": 885
-    },
-    {
-      "name": "新吾爱文2",
-      "url": "https://wap.555b.net/",
-      "checkedAt": "2026-12-13T12:16:46.237Z",
-      "phases": {
-        "search": "error"
-      },
-      "status": "access_restricted",
-      "variant": "upstream",
-      "index": 915
-    },
-    {
-      "name": "新御书屋4",
-      "url": "https://m.yy228.com",
-      "checkedAt": "2026-12-13T12:16:51.375Z",
-      "phases": {
-        "search": "error"
-      },
-      "status": "network_inconclusive",
-      "variant": "upstream",
-      "index": 920
-    },
-    {
-      "name": "无极小说5",
-      "url": "https://www.wujis.net/",
-      "checkedAt": "2026-12-13T12:16:52.252Z",
-      "phases": {
-        "search": "error"
-      },
-      "status": "empty_result",
-      "variant": "upstream",
-      "index": 940
-    },
-    {
-      "name": "望书阁书",
-      "url": "https://m.wangshugu.com",
-      "checkedAt": "2026-12-13T12:16:56.639Z",
-      "phases": {
-        "search": "error"
-      },
-      "status": "network_inconclusive",
-      "variant": "upstream",
-      "index": 975
-    },
-    {
-      "name": "木子小说",
-      "url": "https://www.muzixs.cc/",
-      "checkedAt": "2026-12-13T12:16:58.065Z",
-      "phases": {
-        "search": "success",
-        "detail": "success",
-        "toc": "error"
-      },
-      "status": "unconfirmed",
-      "variant": "upstream",
-      "index": 980
-    },
-    {
-      "name": "来读读破",
-      "url": "https://www.laidudu.com/",
-      "checkedAt": "2026-12-13T12:17:10.655Z",
-      "phases": {
-        "search": "error"
-      },
-      "status": "network_inconclusive",
-      "variant": "upstream",
-      "index": 990
-    },
-    {
-      "name": "格格党阅3",
-      "url": "https://www.rdqsdy.net/",
-      "checkedAt": "2026-12-13T12:17:11.330Z",
-      "phases": {
-        "search": "error"
-      },
-      "status": "empty_result",
-      "variant": "upstream",
-      "index": 1005
-    },
-    {
-      "name": "洋柿子书",
-      "url": "https://www.talebed.com",
-      "checkedAt": "2026-12-13T12:17:19.918Z",
-      "phases": {
-        "search": "success",
-        "detail": "success",
-        "toc": "success",
-        "content": "success"
-      },
-      "status": "pages_not_chapters",
-      "variant": "upstream",
-      "index": 1070
-    },
-    {
-      "name": "涟漪文学",
-      "url": "https://www.lianyiwx.com",
-      "checkedAt": "2026-12-13T12:17:21.914Z",
-      "phases": {
-        "search": "error"
-      },
-      "status": "network_inconclusive",
-      "variant": "upstream",
-      "index": 1075
-    },
-    {
-      "name": "火星小说",
-      "url": "https://mobile.hotread.com",
-      "checkedAt": "2026-12-13T12:17:22.086Z",
-      "phases": {
-        "search": "success",
-        "detail": "success",
-        "toc": "error"
-      },
-      "status": "empty_result",
-      "variant": "upstream",
-      "index": 1095
-    },
-    {
-      "name": "烟雨中文",
-      "url": "https://www.yanyuzw.com/",
-      "checkedAt": "2026-12-13T12:17:36.070Z",
-      "phases": {
-        "search": "error"
-      },
-      "status": "network_inconclusive",
-      "variant": "upstream",
-      "index": 1110
-    },
-    {
-      "name": "燃文小说5",
-      "url": "https://www.ranwen.org/",
-      "checkedAt": "2026-12-13T12:17:49.353Z",
-      "phases": {
-        "search": "error"
-      },
-      "status": "unconfirmed",
-      "variant": "upstream",
-      "index": 1115
-    },
-    {
-      "name": "爪机书屋",
-      "url": "https://zjsw.org",
-      "checkedAt": "2026-12-13T12:17:55.123Z",
-      "phases": {
-        "search": "error"
-      },
-      "status": "unconfirmed",
-      "variant": "upstream",
-      "index": 1120
-    },
-    {
-      "name": "爱书包阅1",
-      "url": "https://www.ishubao.org",
-      "checkedAt": "2026-12-13T12:17:57.089Z",
-      "phases": {
-        "search": "error"
-      },
-      "status": "network_inconclusive",
-      "variant": "upstream",
-      "index": 1140
-    },
-    {
-      "name": "爱搬文屋",
-      "url": "https://www.banwenwu.com",
-      "checkedAt": "2026-12-13T12:17:57.822Z",
-      "phases": {
-        "search": "error"
-      },
-      "status": "empty_result",
-      "variant": "upstream",
-      "index": 1165
-    },
-    {
-      "name": "爱看书八",
-      "url": "https://m.xakshu8.com",
-      "checkedAt": "2026-12-13T12:18:00.575Z",
-      "phases": {
-        "search": "error"
-      },
-      "status": "unconfirmed",
-      "variant": "upstream",
-      "index": 1170
-    },
-    {
-      "name": "爱看吧书",
-      "url": "https://ik8.net",
-      "checkedAt": "2026-12-13T12:18:06.828Z",
+      "name": "故事族书",
+      "url": "https://www.gushizu.com",
+      "checkedAt": "2026-12-13T12:32:57.396Z",
       "phases": {
         "search": "success",
         "detail": "success",
         "toc": "success",
         "content": "error"
       },
-      "status": "unconfirmed",
-      "variant": "upstream",
-      "index": 1175
+      "status": "unconfirmed"
     },
     {
-      "name": "爱阅吧网",
-      "url": "https://iyueba.net",
-      "checkedAt": "2026-12-13T12:18:06.892Z",
+      "name": "文墨中文2",
+      "url": "https://www.maxreader.la",
+      "checkedAt": "2026-12-13T12:32:58.479Z",
       "phases": {
         "search": "error"
       },
-      "status": "empty_result",
-      "variant": "upstream",
-      "index": 1185
-    },
-    {
-      "name": "独步小说3",
-      "url": "https://www.dbxsz.com/",
-      "checkedAt": "2026-12-13T12:18:10.490Z",
-      "phases": {
-        "search": "error"
-      },
-      "status": "network_inconclusive",
-      "variant": "upstream",
-      "index": 1190
-    },
-    {
-      "name": "男友书屋",
-      "url": "https://www.nanyou15.com",
-      "checkedAt": "2026-12-13T12:18:12.430Z",
-      "phases": {
-        "search": "error"
-      },
-      "status": "empty_result",
-      "variant": "upstream",
-      "index": 1220
-    },
-    {
-      "name": "白浅小说",
-      "url": "https://m.178yhr.com",
-      "checkedAt": "2026-12-13T12:18:18.669Z",
-      "phases": {
-        "search": "error"
-      },
-      "status": "empty_result",
-      "variant": "upstream",
-      "index": 1225
-    },
-    {
-      "name": "百度小说1",
-      "url": "https://dushu.baidu.com",
-      "checkedAt": "2026-12-13T12:18:20.566Z",
-      "phases": {
-        "search": "success",
-        "detail": "success",
-        "toc": "success",
-        "content": "success"
-      },
-      "status": "unconfirmed",
-      "variant": "upstream",
-      "index": 1230
-    },
-    {
-      "name": "看书夜明",
-      "url": "https://www.83kss.cc",
-      "checkedAt": "2026-12-13T12:18:23.305Z",
-      "phases": {
-        "search": "error"
-      },
-      "status": "empty_result",
-      "variant": "upstream",
-      "index": 1240
-    },
-    {
-      "name": "看书网阅",
-      "url": "https://www.kanzh.com/",
-      "checkedAt": "2026-12-13T12:18:29.001Z",
-      "phases": {
-        "search": "success",
-        "detail": "success",
-        "toc": "success",
-        "content": "error"
-      },
-      "status": "unconfirmed",
-      "variant": "upstream",
-      "index": 1245
-    },
-    {
-      "name": "种田小说2",
-      "url": "https://zhongtianwen.cn",
-      "checkedAt": "2026-12-13T12:18:34.449Z",
-      "status": "network_inconclusive",
-      "variant": "upstream",
-      "index": 1265
-    },
-    {
-      "name": "呗言情网",
-      "url": "https://www.123yqaa.com",
-      "checkedAt": "2026-12-13T12:15:22.415Z",
-      "phases": {
-        "search": "error"
-      },
-      "status": "access_restricted",
-      "variant": "upstream",
-      "index": 218
-    },
-    {
-      "name": "乐文小说6",
-      "url": "https://www.jwzhn.com/",
-      "checkedAt": "2026-12-13T12:15:24.347Z",
-      "phases": {
-        "search": "error"
-      },
-      "status": "unconfirmed",
-      "variant": "upstream",
-      "index": 311
-    },
-    {
-      "name": "乐文小说7",
-      "url": "https://www.syhzzf.com/",
-      "checkedAt": "2026-12-13T12:15:24.434Z",
-      "phases": {
-        "search": "error"
-      },
-      "status": "unconfirmed",
-      "variant": "upstream",
-      "index": 312
-    },
-    {
-      "name": "九一中文",
-      "url": "https://www.91zww.com/",
-      "checkedAt": "2026-12-13T12:15:24.525Z",
-      "phases": {
-        "search": "error"
-      },
-      "status": "empty_result",
-      "variant": "upstream",
-      "index": 317
-    },
-    {
-      "name": "九九藏书1",
-      "url": "https://www.99csw.com",
-      "checkedAt": "2026-12-13T12:15:31.002Z",
-      "phases": {
-        "search": "error"
-      },
-      "status": "access_restricted",
-      "variant": "upstream",
-      "index": 319
-    },
-    {
-      "name": "书斋书苑",
-      "url": "https://www.royalroad.com/home",
-      "checkedAt": "2026-12-13T12:15:31.489Z",
-      "phases": {
-        "search": "error"
-      },
-      "status": "access_restricted",
-      "variant": "upstream",
-      "index": 354
-    },
-    {
-      "name": "书旗小说2",
-      "url": "https://www.shuq.net/",
-      "checkedAt": "2026-12-13T12:15:31.968Z",
-      "phases": {
-        "search": "error"
-      },
-      "status": "access_restricted",
-      "variant": "upstream",
-      "index": 356
-    },
-    {
-      "name": "书苑书屋3",
-      "url": "https://syosetu.org/",
-      "checkedAt": "2026-12-13T12:15:33.282Z",
-      "phases": {
-        "search": "error"
-      },
-      "status": "access_restricted",
-      "variant": "upstream",
-      "index": 368
-    },
-    {
-      "name": "书迷楼书",
-      "url": "https://www.shumilou.co/",
-      "checkedAt": "2026-12-13T12:15:34.152Z",
-      "phases": {
-        "search": "error"
-      },
-      "status": "access_restricted",
-      "variant": "upstream",
-      "index": 378
-    },
-    {
-      "name": "二小说书",
-      "url": "https://m.sdhear.com",
-      "checkedAt": "2026-12-13T12:15:34.941Z",
-      "phases": {
-        "search": "error"
-      },
-      "status": "network_inconclusive",
-      "variant": "upstream",
-      "index": 384
-    },
-    {
-      "name": "五二书库1",
-      "url": "https://po.net",
-      "checkedAt": "2026-12-13T12:15:35.298Z",
-      "phases": {
-        "search": "success",
-        "detail": "success",
-        "toc": "success",
-        "content": "success"
-      },
-      "status": "pages_not_chapters",
-      "variant": "upstream",
-      "index": 391
-    },
-    {
-      "name": "亿软网吧1",
-      "url": "https://www.iyruan.com/",
-      "checkedAt": "2026-12-13T12:15:35.761Z",
-      "phases": {
-        "search": "error"
-      },
-      "status": "network_inconclusive",
-      "variant": "upstream",
-      "index": 412
-    },
-    {
-      "name": "何所忆网",
-      "url": "https://www.baokuzw.com",
-      "checkedAt": "2026-12-13T12:15:45.589Z",
-      "phases": {
-        "search": "error"
-      },
-      "status": "access_restricted",
-      "variant": "upstream",
-      "index": 428
-    },
-    {
-      "name": "偶遇小说",
-      "url": "https://m.oue8.com",
-      "checkedAt": "2026-12-13T12:15:50.347Z",
-      "phases": {
-        "search": "error"
-      },
-      "status": "access_restricted",
-      "variant": "upstream",
-      "index": 431
-    },
-    {
-      "name": "全本免费",
-      "url": "https://m.qbmfxs.com",
-      "checkedAt": "2026-12-13T12:15:52.959Z",
-      "phases": {
-        "search": "error"
-      },
-      "status": "network_inconclusive",
-      "variant": "upstream",
-      "index": 442
-    },
-    {
-      "name": "全本小说12",
-      "url": "https://www.heenee.com/",
-      "checkedAt": "2026-12-13T12:15:58.701Z",
-      "phases": {
-        "search": "error"
-      },
-      "status": "unconfirmed",
-      "variant": "upstream",
-      "index": 456
-    },
-    {
-      "name": "全本小说18",
-      "url": "https://www.quanben.net",
-      "checkedAt": "2026-12-13T12:16:03.700Z",
-      "phases": {
-        "search": "error"
-      },
-      "status": "access_restricted",
-      "variant": "upstream",
-      "index": 462
-    },
-    {
-      "name": "全本小说19",
-      "url": "https://www.quanbenba.com/",
-      "checkedAt": "2026-12-13T12:16:05.230Z",
-      "phases": {
-        "search": "error"
-      },
-      "status": "unconfirmed",
-      "variant": "upstream",
-      "index": 463
-    },
-    {
-      "name": "华丽家族",
-      "url": "https://www.hljzc.cc",
-      "checkedAt": "2026-12-13T12:16:05.646Z",
-      "phases": {
-        "search": "error"
-      },
-      "status": "access_restricted",
-      "variant": "upstream",
-      "index": 509
-    },
-    {
-      "name": "吉内斯小",
-      "url": "https://www.jnsxs.com",
-      "checkedAt": "2026-12-13T12:16:06.173Z",
-      "phases": {
-        "search": "success",
-        "detail": "success",
-        "toc": "success",
-        "content": "success"
-      },
-      "status": "selected",
-      "variant": "upstream",
-      "index": 533
-    },
-    {
-      "name": "品书斋书",
-      "url": "https://www.pinshuzhai.com",
-      "checkedAt": "2026-12-13T12:16:07.146Z",
-      "phases": {
-        "search": "success",
-        "detail": "success",
-        "toc": "success",
-        "content": "error"
-      },
-      "status": "unconfirmed",
-      "variant": "upstream",
-      "index": 551
-    },
-    {
-      "name": "哎呦文学",
-      "url": "https://www.auwxw.com",
-      "checkedAt": "2026-12-13T12:16:08.268Z",
-      "phases": {
-        "search": "error"
-      },
-      "status": "empty_result",
-      "variant": "upstream",
-      "index": 553
-    },
-    {
-      "name": "土豆小说",
-      "url": "https://spudnovel.com",
-      "checkedAt": "2026-12-13T12:16:17.446Z",
-      "phases": {
-        "search": "error"
-      },
-      "status": "access_restricted",
-      "variant": "upstream",
-      "index": 576
-    },
-    {
-      "name": "土豪小说",
-      "url": "https://www.yeziwx.com",
-      "checkedAt": "2026-12-13T12:16:21.882Z",
-      "phases": {
-        "search": "error"
-      },
-      "status": "network_inconclusive",
-      "variant": "upstream",
-      "index": 577
-    },
-    {
-      "name": "基本中文2",
-      "url": "https://www.156zwcc.cc",
-      "checkedAt": "2026-12-13T12:16:23.397Z",
-      "phases": {
-        "search": "success",
-        "detail": "success",
-        "toc": "success",
-        "content": "success"
-      },
-      "status": "quality_review",
-      "variant": "upstream",
-      "index": 583
-    },
-    {
-      "name": "基本中文3",
-      "url": "https://www.156zwdd.cc",
-      "checkedAt": "2026-12-13T12:16:37.994Z",
-      "phases": {
-        "search": "success",
-        "detail": "success",
-        "toc": "success",
-        "content": "success"
-      },
-      "status": "quality_review",
-      "variant": "upstream",
-      "index": 584
-    },
-    {
-      "name": "壁落小说1",
-      "url": "https://wap.biquluo.info",
-      "checkedAt": "2026-12-13T12:16:45.172Z",
-      "phases": {
-        "search": "success",
-        "detail": "success",
-        "toc": "success",
-        "content": "success"
-      },
-      "status": "duplicate_target",
-      "variant": "upstream",
-      "index": 586
-    },
-    {
-      "name": "壁落小说2",
-      "url": "https://wap.biquluo.la/",
-      "checkedAt": "2026-12-13T12:16:57.060Z",
-      "phases": {
-        "search": "success",
-        "detail": "success",
-        "toc": "success",
-        "content": "success"
-      },
-      "status": "selected",
-      "variant": "upstream",
-      "index": 587
-    },
-    {
-      "name": "多多书院4",
-      "url": "https://www.txtduo.net/",
-      "checkedAt": "2026-12-13T12:16:57.543Z",
-      "phases": {
-        "search": "error"
-      },
-      "status": "unconfirmed",
-      "variant": "upstream",
-      "index": 593
-    },
-    {
-      "name": "大文学小",
-      "url": "https://www.dawenxue.net/",
-      "checkedAt": "2026-12-13T12:17:04.705Z",
-      "phases": {
-        "search": "error"
-      },
-      "status": "unconfirmed",
-      "variant": "upstream",
-      "index": 608
-    },
-    {
-      "name": "大文学阅",
-      "url": "https://www.ssdzgj.com/",
-      "checkedAt": "2026-12-13T12:17:11.266Z",
-      "phases": {
-        "search": "error"
-      },
-      "status": "unconfirmed",
-      "variant": "upstream",
-      "index": 609
-    },
-    {
-      "name": "天域小说6",
-      "url": "https://www.tycqzw.com",
-      "checkedAt": "2026-12-13T12:17:14.914Z",
-      "phases": {
-        "search": "error"
-      },
-      "status": "network_inconclusive",
-      "variant": "upstream",
-      "index": 626
-    },
-    {
-      "name": "天域小说7",
-      "url": "https://www.tycqzw.la",
-      "checkedAt": "2026-12-13T12:17:20.077Z",
-      "phases": {
-        "search": "error"
-      },
-      "status": "network_inconclusive",
-      "variant": "upstream",
-      "index": 627
-    },
-    {
-      "name": "天集中文",
-      "url": "https://www.tianjizw.com",
-      "checkedAt": "2026-12-13T12:17:21.977Z",
-      "phases": {
-        "search": "error"
-      },
-      "status": "access_restricted",
-      "variant": "upstream",
-      "index": 642
-    },
-    {
-      "name": "奇猫中文",
-      "url": "https://www.qimaozw.com",
-      "checkedAt": "2026-12-13T12:17:26.879Z",
-      "phases": {
-        "search": "error"
-      },
-      "status": "access_restricted",
-      "variant": "upstream",
-      "index": 658
-    },
-    {
-      "name": "完本小说4",
-      "url": "https://www.wbxs.org",
-      "checkedAt": "2026-12-13T12:17:28.589Z",
-      "phases": {
-        "search": "error"
-      },
-      "status": "empty_result",
-      "variant": "upstream",
-      "index": 673
-    },
-    {
-      "name": "小原小说",
-      "url": "https://m.min-yuan.com",
-      "checkedAt": "2026-12-13T12:17:29.225Z",
-      "phases": {
-        "search": "error"
-      },
-      "status": "access_restricted",
-      "variant": "upstream",
-      "index": 681
-    },
-    {
-      "name": "小说阅读2",
-      "url": "https://www.95590.org",
-      "checkedAt": "2026-12-13T12:17:30.815Z",
-      "phases": {
-        "search": "error"
-      },
-      "status": "access_restricted",
-      "variant": "upstream",
-      "index": 738
-    },
-    {
-      "name": "小说阅读3",
-      "url": "https://www.readnovel.com",
-      "checkedAt": "2026-12-13T12:17:39.209Z",
-      "status": "rule_or_engine_error",
-      "variant": "upstream",
-      "index": 739
-    },
-    {
-      "name": "就爱读小1",
-      "url": "https://m.92dxs.org",
-      "checkedAt": "2026-12-13T12:17:40.157Z",
-      "phases": {
-        "search": "success",
-        "detail": "success",
-        "toc": "success",
-        "content": "success"
-      },
-      "status": "duplicate_target",
-      "variant": "upstream",
-      "index": 747
-    },
-    {
-      "name": "全本小说21",
-      "url": "https://www.wanbenxs.cc",
-      "checkedAt": "2026-12-13T12:16:28.556Z",
-      "phases": {
-        "search": "success",
-        "detail": "success",
-        "toc": "success",
-        "content": "success"
-      },
-      "status": "selected",
-      "variant": "adjusted",
-      "index": 465
-    },
-    {
-      "name": "开心文学2",
-      "url": "https://www.kxwx.org",
-      "checkedAt": "2026-12-13T12:18:11.327Z",
-      "phases": {
-        "search": "success",
-        "detail": "success",
-        "toc": "success",
-        "content": "success"
-      },
-      "status": "selected",
-      "variant": "adjusted",
-      "index": 780
-    },
-    {
-      "name": "三三言情",
-      "url": "https://m.x33yq.org",
-      "checkedAt": "2026-12-13T12:18:52.418Z",
-      "phases": {
-        "search": "error"
-      },
-      "status": "unconfirmed",
-      "variant": "upstream",
-      "index": 214
-    },
-    {
-      "name": "三八小说1",
-      "url": "https://m.38xs.com/",
-      "checkedAt": "2026-12-13T12:18:52.493Z",
-      "phases": {
-        "search": "error"
-      },
-      "status": "unconfirmed",
-      "variant": "upstream",
-      "index": 277
-    },
-    {
-      "name": "不爱小说",
-      "url": "https://m.20xs.org",
-      "checkedAt": "2026-12-13T12:18:52.563Z",
-      "phases": {
-        "search": "error"
-      },
-      "status": "unconfirmed",
-      "variant": "upstream",
-      "index": 284
-    },
-    {
-      "name": "书海阁子1",
-      "url": "https://m.shuhaige.net/",
-      "checkedAt": "2026-12-13T12:18:52.629Z",
-      "phases": {
-        "search": "error"
-      },
-      "status": "unconfirmed",
-      "variant": "upstream",
-      "index": 360
-    },
-    {
-      "name": "基本中文3",
-      "url": "https://www.156zwdd.cc",
-      "checkedAt": "2026-12-13T12:18:55.279Z",
-      "phases": {
-        "search": "success",
-        "detail": "success",
-        "toc": "success",
-        "content": "success"
-      },
-      "status": "title_mismatch",
-      "variant": "adjusted",
-      "index": 584
-    },
-    {
-      "name": "基本中文3",
-      "url": "https://www.156zwdd.cc",
-      "checkedAt": "2026-12-13T12:20:47.140Z",
-      "phases": {
-        "search": "success",
-        "detail": "success",
-        "toc": "success",
-        "content": "success"
-      },
-      "status": "selected",
-      "variant": "adjusted",
-      "index": 584
-    },
-    {
-      "name": "笔下文学5",
-      "url": "https://www.bxwx.co",
-      "checkedAt": "2026-12-13T12:19:41.587Z",
-      "phases": {
-        "search": "error"
-      },
-      "status": "empty_result",
-      "variant": "upstream",
-      "index": 1282
-    },
-    {
-      "name": "笔下文学7",
-      "url": "https://www.bxwx5.cc/",
-      "checkedAt": "2026-12-13T12:19:41.662Z",
-      "phases": {
-        "search": "error"
-      },
-      "status": "access_restricted",
-      "variant": "upstream",
-      "index": 1284
-    },
-    {
-      "name": "笔尚小说1",
-      "url": "https://www.bsxiaoshuo.com",
-      "checkedAt": "2026-12-13T12:19:41.731Z",
-      "phases": {
-        "search": "error"
-      },
-      "status": "unconfirmed",
-      "variant": "upstream",
-      "index": 1295
-    },
-    {
-      "name": "篱笆文学1",
-      "url": "https://m.libahao.com",
-      "checkedAt": "2026-12-13T12:19:41.796Z",
-      "phases": {
-        "search": "error"
-      },
-      "status": "access_restricted",
-      "variant": "upstream",
-      "index": 1320
-    },
-    {
-      "name": "米读小说4",
-      "url": "https://www.nsdkh.com/",
-      "checkedAt": "2026-12-13T12:19:45.610Z",
-      "phases": {
-        "search": "error"
-      },
-      "status": "unconfirmed",
-      "variant": "upstream",
-      "index": 1326
-    },
-    {
-      "name": "精华书阁",
-      "url": "https://m.jhsssd.com",
-      "checkedAt": "2026-12-13T12:19:50.504Z",
-      "phases": {
-        "search": "error"
-      },
-      "status": "access_restricted",
-      "variant": "upstream",
-      "index": 1327
-    },
-    {
-      "name": "系统小说",
-      "url": "https://xitongliu.cn",
-      "checkedAt": "2026-12-13T12:19:51.492Z",
-      "phases": {
-        "search": "error"
-      },
-      "status": "access_restricted",
-      "variant": "upstream",
-      "index": 1334
-    },
-    {
-      "name": "经典书库1",
-      "url": "https://www.jingdianbook.com",
-      "checkedAt": "2026-12-13T12:19:51.659Z",
-      "phases": {
-        "search": "error"
-      },
-      "status": "empty_result",
-      "variant": "upstream",
-      "index": 1340
-    },
-    {
-      "name": "网阅完本",
-      "url": "https://www.beiwobook.cc",
-      "checkedAt": "2026-12-13T12:19:54.938Z",
-      "phases": {
-        "search": "error"
-      },
-      "status": "access_restricted",
-      "variant": "upstream",
-      "index": 1352
-    },
-    {
-      "name": "落霞小说1",
-      "url": "https://luoxiadushu.com",
-      "checkedAt": "2026-12-13T12:19:58.864Z",
-      "status": "network_inconclusive",
-      "variant": "upstream",
-      "index": 1387
-    },
-    {
-      "name": "落霞小说2",
-      "url": "https://www.luoxia.com",
-      "checkedAt": "2026-12-13T12:20:00.698Z",
-      "phases": {
-        "search": "error"
-      },
-      "status": "empty_result",
-      "variant": "upstream",
-      "index": 1388
-    },
-    {
-      "name": "读书网书2",
-      "url": "https://www.dushu.com",
-      "checkedAt": "2026-12-13T12:20:01.598Z",
-      "phases": {
-        "search": "error"
-      },
-      "status": "empty_result",
-      "variant": "upstream",
-      "index": 1428
-    },
-    {
-      "name": "豆花文学2",
-      "url": "https://www.douhuawenxue.com",
-      "checkedAt": "2026-12-13T12:20:05.174Z",
-      "phases": {
-        "search": "success",
-        "detail": "success",
-        "toc": "success",
-        "content": "success"
-      },
-      "status": "redirect_to_homepage",
-      "variant": "upstream",
-      "index": 1438
-    },
-    {
-      "name": "趣书吧书",
-      "url": "https://www.39shuwu.com/",
-      "checkedAt": "2026-12-13T12:20:11.519Z",
-      "phases": {
-        "search": "error"
-      },
-      "status": "unconfirmed",
-      "variant": "upstream",
-      "index": 1449
-    },
-    {
-      "name": "轩宇阅读",
-      "url": "https://www.xyyuedu.com",
-      "checkedAt": "2026-12-13T12:20:13.238Z",
-      "phases": {
-        "search": "success",
-        "detail": "success",
-        "toc": "success",
-        "content": "error"
-      },
-      "status": "unconfirmed",
-      "variant": "upstream",
-      "index": 1453
-    },
-    {
-      "name": "轻小说小",
-      "url": "https://minipapi.sfacg.com",
-      "checkedAt": "2026-12-13T12:20:21.278Z",
-      "phases": {
-        "search": "success",
-        "detail": "success",
-        "toc": "success",
-        "content": "success"
-      },
-      "status": "retested_without_auth",
-      "variant": "upstream",
-      "index": 1461
-    },
-    {
-      "name": "追书网书",
-      "url": "https://www.zhuishu.com",
-      "checkedAt": "2026-12-13T12:20:30.366Z",
-      "phases": {
-        "search": "success",
-        "detail": "success",
-        "toc": "error"
-      },
-      "status": "rule_or_engine_error",
-      "variant": "upstream",
-      "index": 1475
-    },
-    {
-      "name": "酷书阁小",
-      "url": "https://www.kushuge.com",
-      "checkedAt": "2026-12-13T12:20:36.742Z",
-      "phases": {
-        "search": "success",
-        "detail": "success",
-        "toc": "success",
-        "content": "success"
-      },
-      "status": "selected",
-      "variant": "upstream",
-      "index": 1486
-    },
-    {
-      "name": "键盘小说3",
-      "url": "https://www.jianpan.la",
-      "checkedAt": "2026-12-13T12:20:38.210Z",
-      "phases": {
-        "search": "error"
-      },
-      "status": "network_inconclusive",
-      "variant": "upstream",
-      "index": 1497
-    },
-    {
-      "name": "阅读书屋2",
-      "url": "https://www.vikbook.com/",
-      "checkedAt": "2026-12-13T12:20:44.531Z",
-      "phases": {
-        "search": "success",
-        "detail": "success",
-        "toc": "success",
-        "content": "success"
-      },
-      "status": "unconfirmed",
-      "variant": "upstream",
-      "index": 1516
-    },
-    {
-      "name": "轻小说小",
-      "url": "https://minipapi.sfacg.com",
-      "checkedAt": "2026-12-13T12:23:04.103Z",
-      "phases": {
-        "search": "success",
-        "detail": "success",
-        "toc": "success",
-        "content": "success"
-      },
-      "status": "selected",
-      "variant": "adjusted",
-      "index": 1461
+      "status": "network_inconclusive"
     }
   ],
   "notes": [
     "夜天连看首次请求无响应，重试完成全链路和网页复核。",
-    "候选记录区分访问限制、网络未决、规则或引擎错误，未判定永久停站。"
+    "候选记录区分访问限制、网络未决、规则或引擎错误，未判定永久停站。",
+    "壁落小说两个入口一并隔离。"
+  ],
+  "previousBatch": {
+    "summary": {
+      "active": 30,
+      "target": 30,
+      "shortfall": 0,
+      "serverSamplePassed": 30,
+      "retained": 21,
+      "new": 9,
+      "removed": 0,
+      "cumulativeUserQuarantined": 58,
+      "candidatesChecked": 140
+    },
+    "candidateAudit": [
+      {
+        "name": "红袖添香",
+        "url": "https://hongxiua.com",
+        "checkedAt": "2026-12-13T12:13:11.962Z",
+        "phases": {
+          "search": "error"
+        },
+        "status": "network_inconclusive",
+        "variant": "upstream",
+        "index": 3
+      },
+      {
+        "name": "笔趣阁81",
+        "url": "https://m.bqg6.xyz",
+        "checkedAt": "2026-12-13T12:13:12.053Z",
+        "phases": {
+          "search": "success",
+          "detail": "success",
+          "toc": "success",
+          "content": "success"
+        },
+        "status": "quality_review",
+        "variant": "upstream",
+        "index": 91
+      },
+      {
+        "name": "笔趣阁94",
+        "url": "https://m.qbiqus.com",
+        "checkedAt": "2026-12-13T12:13:12.146Z",
+        "phases": {
+          "search": "error"
+        },
+        "status": "empty_result",
+        "variant": "upstream",
+        "index": 104
+      },
+      {
+        "name": "笔趣阁133",
+        "url": "https://www.biqugesk.org",
+        "checkedAt": "2026-12-13T12:13:12.219Z",
+        "phases": {
+          "search": "error"
+        },
+        "status": "network_inconclusive",
+        "variant": "upstream",
+        "index": 143
+      },
+      {
+        "name": "笔趣阁146",
+        "url": "https://www.bqg6.com/",
+        "checkedAt": "2026-12-13T12:13:19.536Z",
+        "phases": {
+          "search": "error"
+        },
+        "status": "network_inconclusive",
+        "variant": "upstream",
+        "index": 156
+      },
+      {
+        "name": "笔趣阁159",
+        "url": "https://www.mianfeixiaoshuoyueduwang.com/",
+        "checkedAt": "2026-12-13T12:13:21.533Z",
+        "phases": {
+          "search": "error"
+        },
+        "status": "network_inconclusive",
+        "variant": "upstream",
+        "index": 169
+      },
+      {
+        "name": "笔趣阁172",
+        "url": "https://www.xbiquge.la/",
+        "checkedAt": "2026-12-13T12:13:29.212Z",
+        "phases": {
+          "search": "error"
+        },
+        "status": "network_inconclusive",
+        "variant": "upstream",
+        "index": 182
+      },
+      {
+        "name": "笔趣阁185",
+        "url": "https://www.yuanzunxs.cc/",
+        "checkedAt": "2026-12-13T12:13:33.193Z",
+        "phases": {
+          "search": "error"
+        },
+        "status": "unconfirmed",
+        "variant": "upstream",
+        "index": 195
+      },
+      {
+        "name": "修小说书",
+        "url": "https://kuaiapi.jiaston.com",
+        "checkedAt": "2026-12-13T12:13:36.934Z",
+        "phases": {
+          "search": "error"
+        },
+        "status": "unconfirmed",
+        "variant": "upstream",
+        "index": 215
+      },
+      {
+        "name": "三五中文2",
+        "url": "https://www.xkushu.com",
+        "checkedAt": "2026-12-13T12:13:43.107Z",
+        "phases": {
+          "search": "error"
+        },
+        "status": "rule_or_engine_error",
+        "variant": "upstream",
+        "index": 275
+      },
+      {
+        "name": "中华诗词",
+        "url": "https://m.zhonghuashici.com/",
+        "checkedAt": "2026-12-13T12:13:43.199Z",
+        "phases": {
+          "search": "success",
+          "detail": "success",
+          "toc": "success",
+          "content": "success"
+        },
+        "status": "insufficient_chapters",
+        "variant": "upstream",
+        "index": 290
+      },
+      {
+        "name": "乐文小说5",
+        "url": "https://wap.maxreader.net",
+        "checkedAt": "2026-12-13T12:13:43.566Z",
+        "phases": {
+          "search": "error"
+        },
+        "status": "network_inconclusive",
+        "variant": "upstream",
+        "index": 310
+      },
+      {
+        "name": "五五读书2",
+        "url": "https://www.changduzw.com",
+        "checkedAt": "2026-12-13T12:13:45.993Z",
+        "phases": {
+          "search": "error"
+        },
+        "status": "network_inconclusive",
+        "variant": "upstream",
+        "index": 395
+      },
+      {
+        "name": "亿软小说4",
+        "url": "https://m.yruan.com",
+        "checkedAt": "2026-12-13T12:13:48.445Z",
+        "phases": {
+          "search": "error"
+        },
+        "status": "network_inconclusive",
+        "variant": "upstream",
+        "index": 410
+      },
+      {
+        "name": "俊逸小说2",
+        "url": "https://www.maoduxs.com",
+        "checkedAt": "2026-12-13T12:14:04.744Z",
+        "phases": {
+          "search": "error"
+        },
+        "status": "network_inconclusive",
+        "variant": "upstream",
+        "index": 430
+      },
+      {
+        "name": "免费小说3",
+        "url": "https://www.jucewu.com",
+        "checkedAt": "2026-12-13T12:14:14.322Z",
+        "phases": {
+          "search": "error"
+        },
+        "status": "empty_result",
+        "variant": "upstream",
+        "index": 435
+      },
+      {
+        "name": "全本小说16",
+        "url": "https://www.qbxsb.com",
+        "checkedAt": "2026-12-13T12:14:17.316Z",
+        "phases": {
+          "search": "error"
+        },
+        "status": "empty_result",
+        "variant": "upstream",
+        "index": 460
+      },
+      {
+        "name": "全本小说21",
+        "url": "https://www.wanbenxs.cc",
+        "checkedAt": "2026-12-13T12:14:18.951Z",
+        "phases": {
+          "search": "success",
+          "detail": "success",
+          "toc": "success",
+          "content": "success"
+        },
+        "status": "quality_review",
+        "variant": "upstream",
+        "index": 465
+      },
+      {
+        "name": "八一中文8",
+        "url": "https://www.bayiwxw.com/",
+        "checkedAt": "2026-12-13T12:14:19.137Z",
+        "phases": {
+          "search": "error"
+        },
+        "status": "access_restricted",
+        "variant": "upstream",
+        "index": 475
+      },
+      {
+        "name": "半夏小说2",
+        "url": "https://www.xbanxia.cc/",
+        "checkedAt": "2026-12-13T12:14:21.076Z",
+        "phases": {
+          "search": "error"
+        },
+        "status": "access_restricted",
+        "variant": "upstream",
+        "index": 505
+      },
+      {
+        "name": "国学经典",
+        "url": "https://guoxue.wunpu.com/",
+        "checkedAt": "2026-12-13T12:14:25.269Z",
+        "phases": {
+          "search": "error"
+        },
+        "status": "access_restricted",
+        "variant": "upstream",
+        "index": 575
+      },
+      {
+        "name": "地缘小说",
+        "url": "https://www.jubu.cc",
+        "checkedAt": "2026-12-13T12:14:31.876Z",
+        "phases": {
+          "search": "error"
+        },
+        "status": "empty_result",
+        "variant": "upstream",
+        "index": 580
+      },
+      {
+        "name": "塔读网站",
+        "url": "https://www.tadu.com/",
+        "checkedAt": "2026-12-13T12:14:32.180Z",
+        "phases": {
+          "search": "success",
+          "detail": "success",
+          "toc": "success",
+          "content": "error"
+        },
+        "status": "insufficient_chapters",
+        "variant": "upstream",
+        "index": 585
+      },
+      {
+        "name": "夜伴书屋2",
+        "url": "https://www.yeban360.com/",
+        "checkedAt": "2026-12-13T12:14:34.432Z",
+        "phases": {
+          "search": "error"
+        },
+        "status": "empty_result",
+        "variant": "upstream",
+        "index": 595
+      },
+      {
+        "name": "大白小说",
+        "url": "https://www.dabaipc.com",
+        "checkedAt": "2026-12-13T12:14:37.101Z",
+        "phases": {
+          "search": "error"
+        },
+        "status": "empty_result",
+        "variant": "upstream",
+        "index": 610
+      },
+      {
+        "name": "天域小说5",
+        "url": "https://www.tycqxs.com/",
+        "checkedAt": "2026-12-13T12:14:46.214Z",
+        "phases": {
+          "search": "error"
+        },
+        "status": "network_inconclusive",
+        "variant": "upstream",
+        "index": 625
+      },
+      {
+        "name": "天域小说10",
+        "url": "https://www.zmccx.com/",
+        "checkedAt": "2026-12-13T12:14:50.023Z",
+        "phases": {
+          "search": "error"
+        },
+        "status": "network_inconclusive",
+        "variant": "upstream",
+        "index": 630
+      },
+      {
+        "name": "天天小说2",
+        "url": "https://ttks.tw/",
+        "checkedAt": "2026-12-13T12:14:56.703Z",
+        "phases": {
+          "search": "success",
+          "detail": "success",
+          "toc": "success",
+          "content": "success"
+        },
+        "status": "network_dependency",
+        "variant": "upstream",
+        "index": 635
+      },
+      {
+        "name": "天空书屋",
+        "url": "https://m.tkshuw.com",
+        "checkedAt": "2026-12-13T12:14:58.050Z",
+        "phases": {
+          "search": "error"
+        },
+        "status": "rule_or_engine_error",
+        "variant": "upstream",
+        "index": 640
+      },
+      {
+        "name": "奇书网书5",
+        "url": "https://www.qishuta.la/",
+        "checkedAt": "2026-12-13T12:14:59.850Z",
+        "phases": {
+          "search": "error"
+        },
+        "status": "network_inconclusive",
+        "variant": "upstream",
+        "index": 650
+      },
+      {
+        "name": "女生文学",
+        "url": "https://www.dmx5.cc",
+        "checkedAt": "2026-12-13T12:15:00.212Z",
+        "phases": {
+          "search": "error"
+        },
+        "status": "empty_result",
+        "variant": "upstream",
+        "index": 660
+      },
+      {
+        "name": "字码小说",
+        "url": "https://zmhxs.com",
+        "checkedAt": "2026-12-13T12:15:09.933Z",
+        "phases": {
+          "search": "error"
+        },
+        "status": "unconfirmed",
+        "variant": "upstream",
+        "index": 665
+      },
+      {
+        "name": "完本小说1",
+        "url": "https://www.finalbooks.work",
+        "checkedAt": "2026-12-13T12:15:11.847Z",
+        "status": "rule_or_engine_error",
+        "variant": "upstream",
+        "index": 670
+      },
+      {
+        "name": "完本阁书",
+        "url": "https://www.ghost580.com",
+        "checkedAt": "2026-12-13T12:15:12.855Z",
+        "phases": {
+          "search": "error"
+        },
+        "status": "network_inconclusive",
+        "variant": "upstream",
+        "index": 675
+      },
+      {
+        "name": "小说书库3",
+        "url": "https://www.xs177.com",
+        "checkedAt": "2026-12-13T12:15:20.249Z",
+        "phases": {
+          "search": "error"
+        },
+        "status": "network_inconclusive",
+        "variant": "upstream",
+        "index": 700
+      },
+      {
+        "name": "小说屋书2",
+        "url": "https://www.xiaoshuo5.com",
+        "checkedAt": "2026-12-13T12:15:29.283Z",
+        "status": "access_restricted",
+        "variant": "upstream",
+        "index": 710
+      },
+      {
+        "name": "小说狂人",
+        "url": "https://czbooks.net/",
+        "checkedAt": "2026-12-13T12:15:33.907Z",
+        "status": "network_inconclusive",
+        "variant": "upstream",
+        "index": 715
+      },
+      {
+        "name": "小说网书9",
+        "url": "https://www.00xiaoshuo.net/",
+        "checkedAt": "2026-12-13T12:15:43.442Z",
+        "phases": {
+          "search": "error"
+        },
+        "status": "access_restricted",
+        "variant": "upstream",
+        "index": 725
+      },
+      {
+        "name": "少年小说1",
+        "url": "https://www.snxs.org",
+        "checkedAt": "2026-12-13T12:15:49.350Z",
+        "phases": {
+          "search": "success",
+          "detail": "success",
+          "toc": "error"
+        },
+        "status": "empty_result",
+        "variant": "upstream",
+        "index": 740
+      },
+      {
+        "name": "就爱文学4",
+        "url": "https://m.92wx.la",
+        "checkedAt": "2026-12-13T12:15:52.006Z",
+        "phases": {
+          "search": "error"
+        },
+        "status": "network_inconclusive",
+        "variant": "upstream",
+        "index": 745
+      },
+      {
+        "name": "就爱读小4",
+        "url": "https://m.w2dxs.net",
+        "checkedAt": "2026-12-13T12:15:55.988Z",
+        "phases": {
+          "search": "success",
+          "detail": "success",
+          "toc": "success",
+          "content": "success"
+        },
+        "status": "selected",
+        "variant": "upstream",
+        "index": 750
+      },
+      {
+        "name": "希冀小说",
+        "url": "https://m.xi-ji.com",
+        "checkedAt": "2026-12-13T12:15:57.684Z",
+        "phases": {
+          "search": "error"
+        },
+        "status": "unconfirmed",
+        "variant": "upstream",
+        "index": 755
+      },
+      {
+        "name": "开心文学2",
+        "url": "https://www.kxwx.org",
+        "checkedAt": "2026-12-13T12:16:09.366Z",
+        "phases": {
+          "search": "success",
+          "detail": "success",
+          "toc": "success",
+          "content": "success"
+        },
+        "status": "non_chapter_preface",
+        "variant": "upstream",
+        "index": 780
+      },
+      {
+        "name": "得奇小说2",
+        "url": "https://www.deqixs.cc/",
+        "checkedAt": "2026-12-13T12:16:19.207Z",
+        "phases": {
+          "search": "error"
+        },
+        "status": "network_inconclusive",
+        "variant": "upstream",
+        "index": 785
+      },
+      {
+        "name": "御书屋网",
+        "url": "https://m.wmp8.com",
+        "checkedAt": "2026-12-13T12:16:22.791Z",
+        "phases": {
+          "search": "success",
+          "detail": "success",
+          "toc": "error"
+        },
+        "status": "empty_result",
+        "variant": "upstream",
+        "index": 795
+      },
+      {
+        "name": "御宅屋书3",
+        "url": "https://m.ibbxs.com/",
+        "checkedAt": "2026-12-13T12:16:28.161Z",
+        "phases": {
+          "search": "success",
+          "detail": "success",
+          "toc": "success",
+          "content": "success"
+        },
+        "status": "selected",
+        "variant": "upstream",
+        "index": 800
+      },
+      {
+        "name": "微风小说",
+        "url": "https://www.wfxs.tw/",
+        "checkedAt": "2026-12-13T12:16:31.698Z",
+        "phases": {
+          "search": "error"
+        },
+        "status": "empty_result",
+        "variant": "upstream",
+        "index": 805
+      },
+      {
+        "name": "恐怖读书",
+        "url": "https://www.kbdushu.com",
+        "checkedAt": "2026-12-13T12:16:39.518Z",
+        "phases": {
+          "search": "error"
+        },
+        "status": "empty_result",
+        "variant": "upstream",
+        "index": 840
+      },
+      {
+        "name": "悟空看书",
+        "url": "https://www.wkxs.net/",
+        "checkedAt": "2026-12-13T12:16:41.234Z",
+        "phases": {
+          "search": "error"
+        },
+        "status": "network_inconclusive",
+        "variant": "upstream",
+        "index": 845
+      },
+      {
+        "name": "手机小说8",
+        "url": "https://www.shoujixs.com",
+        "checkedAt": "2026-12-13T12:16:43.737Z",
+        "phases": {
+          "search": "error"
+        },
+        "status": "empty_result",
+        "variant": "upstream",
+        "index": 865
+      },
+      {
+        "name": "搜小说网",
+        "url": "https://wap.sou78.com",
+        "checkedAt": "2026-12-13T12:16:46.079Z",
+        "phases": {
+          "search": "error"
+        },
+        "status": "network_inconclusive",
+        "variant": "upstream",
+        "index": 885
+      },
+      {
+        "name": "新吾爱文2",
+        "url": "https://wap.555b.net/",
+        "checkedAt": "2026-12-13T12:16:46.237Z",
+        "phases": {
+          "search": "error"
+        },
+        "status": "access_restricted",
+        "variant": "upstream",
+        "index": 915
+      },
+      {
+        "name": "新御书屋4",
+        "url": "https://m.yy228.com",
+        "checkedAt": "2026-12-13T12:16:51.375Z",
+        "phases": {
+          "search": "error"
+        },
+        "status": "network_inconclusive",
+        "variant": "upstream",
+        "index": 920
+      },
+      {
+        "name": "无极小说5",
+        "url": "https://www.wujis.net/",
+        "checkedAt": "2026-12-13T12:16:52.252Z",
+        "phases": {
+          "search": "error"
+        },
+        "status": "empty_result",
+        "variant": "upstream",
+        "index": 940
+      },
+      {
+        "name": "望书阁书",
+        "url": "https://m.wangshugu.com",
+        "checkedAt": "2026-12-13T12:16:56.639Z",
+        "phases": {
+          "search": "error"
+        },
+        "status": "network_inconclusive",
+        "variant": "upstream",
+        "index": 975
+      },
+      {
+        "name": "木子小说",
+        "url": "https://www.muzixs.cc/",
+        "checkedAt": "2026-12-13T12:16:58.065Z",
+        "phases": {
+          "search": "success",
+          "detail": "success",
+          "toc": "error"
+        },
+        "status": "unconfirmed",
+        "variant": "upstream",
+        "index": 980
+      },
+      {
+        "name": "来读读破",
+        "url": "https://www.laidudu.com/",
+        "checkedAt": "2026-12-13T12:17:10.655Z",
+        "phases": {
+          "search": "error"
+        },
+        "status": "network_inconclusive",
+        "variant": "upstream",
+        "index": 990
+      },
+      {
+        "name": "格格党阅3",
+        "url": "https://www.rdqsdy.net/",
+        "checkedAt": "2026-12-13T12:17:11.330Z",
+        "phases": {
+          "search": "error"
+        },
+        "status": "empty_result",
+        "variant": "upstream",
+        "index": 1005
+      },
+      {
+        "name": "洋柿子书",
+        "url": "https://www.talebed.com",
+        "checkedAt": "2026-12-13T12:17:19.918Z",
+        "phases": {
+          "search": "success",
+          "detail": "success",
+          "toc": "success",
+          "content": "success"
+        },
+        "status": "pages_not_chapters",
+        "variant": "upstream",
+        "index": 1070
+      },
+      {
+        "name": "涟漪文学",
+        "url": "https://www.lianyiwx.com",
+        "checkedAt": "2026-12-13T12:17:21.914Z",
+        "phases": {
+          "search": "error"
+        },
+        "status": "network_inconclusive",
+        "variant": "upstream",
+        "index": 1075
+      },
+      {
+        "name": "火星小说",
+        "url": "https://mobile.hotread.com",
+        "checkedAt": "2026-12-13T12:17:22.086Z",
+        "phases": {
+          "search": "success",
+          "detail": "success",
+          "toc": "error"
+        },
+        "status": "empty_result",
+        "variant": "upstream",
+        "index": 1095
+      },
+      {
+        "name": "烟雨中文",
+        "url": "https://www.yanyuzw.com/",
+        "checkedAt": "2026-12-13T12:17:36.070Z",
+        "phases": {
+          "search": "error"
+        },
+        "status": "network_inconclusive",
+        "variant": "upstream",
+        "index": 1110
+      },
+      {
+        "name": "燃文小说5",
+        "url": "https://www.ranwen.org/",
+        "checkedAt": "2026-12-13T12:17:49.353Z",
+        "phases": {
+          "search": "error"
+        },
+        "status": "unconfirmed",
+        "variant": "upstream",
+        "index": 1115
+      },
+      {
+        "name": "爪机书屋",
+        "url": "https://zjsw.org",
+        "checkedAt": "2026-12-13T12:17:55.123Z",
+        "phases": {
+          "search": "error"
+        },
+        "status": "unconfirmed",
+        "variant": "upstream",
+        "index": 1120
+      },
+      {
+        "name": "爱书包阅1",
+        "url": "https://www.ishubao.org",
+        "checkedAt": "2026-12-13T12:17:57.089Z",
+        "phases": {
+          "search": "error"
+        },
+        "status": "network_inconclusive",
+        "variant": "upstream",
+        "index": 1140
+      },
+      {
+        "name": "爱搬文屋",
+        "url": "https://www.banwenwu.com",
+        "checkedAt": "2026-12-13T12:17:57.822Z",
+        "phases": {
+          "search": "error"
+        },
+        "status": "empty_result",
+        "variant": "upstream",
+        "index": 1165
+      },
+      {
+        "name": "爱看书八",
+        "url": "https://m.xakshu8.com",
+        "checkedAt": "2026-12-13T12:18:00.575Z",
+        "phases": {
+          "search": "error"
+        },
+        "status": "unconfirmed",
+        "variant": "upstream",
+        "index": 1170
+      },
+      {
+        "name": "爱看吧书",
+        "url": "https://ik8.net",
+        "checkedAt": "2026-12-13T12:18:06.828Z",
+        "phases": {
+          "search": "success",
+          "detail": "success",
+          "toc": "success",
+          "content": "error"
+        },
+        "status": "unconfirmed",
+        "variant": "upstream",
+        "index": 1175
+      },
+      {
+        "name": "爱阅吧网",
+        "url": "https://iyueba.net",
+        "checkedAt": "2026-12-13T12:18:06.892Z",
+        "phases": {
+          "search": "error"
+        },
+        "status": "empty_result",
+        "variant": "upstream",
+        "index": 1185
+      },
+      {
+        "name": "独步小说3",
+        "url": "https://www.dbxsz.com/",
+        "checkedAt": "2026-12-13T12:18:10.490Z",
+        "phases": {
+          "search": "error"
+        },
+        "status": "network_inconclusive",
+        "variant": "upstream",
+        "index": 1190
+      },
+      {
+        "name": "男友书屋",
+        "url": "https://www.nanyou15.com",
+        "checkedAt": "2026-12-13T12:18:12.430Z",
+        "phases": {
+          "search": "error"
+        },
+        "status": "empty_result",
+        "variant": "upstream",
+        "index": 1220
+      },
+      {
+        "name": "白浅小说",
+        "url": "https://m.178yhr.com",
+        "checkedAt": "2026-12-13T12:18:18.669Z",
+        "phases": {
+          "search": "error"
+        },
+        "status": "empty_result",
+        "variant": "upstream",
+        "index": 1225
+      },
+      {
+        "name": "百度小说1",
+        "url": "https://dushu.baidu.com",
+        "checkedAt": "2026-12-13T12:18:20.566Z",
+        "phases": {
+          "search": "success",
+          "detail": "success",
+          "toc": "success",
+          "content": "success"
+        },
+        "status": "unconfirmed",
+        "variant": "upstream",
+        "index": 1230
+      },
+      {
+        "name": "看书夜明",
+        "url": "https://www.83kss.cc",
+        "checkedAt": "2026-12-13T12:18:23.305Z",
+        "phases": {
+          "search": "error"
+        },
+        "status": "empty_result",
+        "variant": "upstream",
+        "index": 1240
+      },
+      {
+        "name": "看书网阅",
+        "url": "https://www.kanzh.com/",
+        "checkedAt": "2026-12-13T12:18:29.001Z",
+        "phases": {
+          "search": "success",
+          "detail": "success",
+          "toc": "success",
+          "content": "error"
+        },
+        "status": "unconfirmed",
+        "variant": "upstream",
+        "index": 1245
+      },
+      {
+        "name": "种田小说2",
+        "url": "https://zhongtianwen.cn",
+        "checkedAt": "2026-12-13T12:18:34.449Z",
+        "status": "network_inconclusive",
+        "variant": "upstream",
+        "index": 1265
+      },
+      {
+        "name": "呗言情网",
+        "url": "https://www.123yqaa.com",
+        "checkedAt": "2026-12-13T12:15:22.415Z",
+        "phases": {
+          "search": "error"
+        },
+        "status": "access_restricted",
+        "variant": "upstream",
+        "index": 218
+      },
+      {
+        "name": "乐文小说6",
+        "url": "https://www.jwzhn.com/",
+        "checkedAt": "2026-12-13T12:15:24.347Z",
+        "phases": {
+          "search": "error"
+        },
+        "status": "unconfirmed",
+        "variant": "upstream",
+        "index": 311
+      },
+      {
+        "name": "乐文小说7",
+        "url": "https://www.syhzzf.com/",
+        "checkedAt": "2026-12-13T12:15:24.434Z",
+        "phases": {
+          "search": "error"
+        },
+        "status": "unconfirmed",
+        "variant": "upstream",
+        "index": 312
+      },
+      {
+        "name": "九一中文",
+        "url": "https://www.91zww.com/",
+        "checkedAt": "2026-12-13T12:15:24.525Z",
+        "phases": {
+          "search": "error"
+        },
+        "status": "empty_result",
+        "variant": "upstream",
+        "index": 317
+      },
+      {
+        "name": "九九藏书1",
+        "url": "https://www.99csw.com",
+        "checkedAt": "2026-12-13T12:15:31.002Z",
+        "phases": {
+          "search": "error"
+        },
+        "status": "access_restricted",
+        "variant": "upstream",
+        "index": 319
+      },
+      {
+        "name": "书斋书苑",
+        "url": "https://www.royalroad.com/home",
+        "checkedAt": "2026-12-13T12:15:31.489Z",
+        "phases": {
+          "search": "error"
+        },
+        "status": "access_restricted",
+        "variant": "upstream",
+        "index": 354
+      },
+      {
+        "name": "书旗小说2",
+        "url": "https://www.shuq.net/",
+        "checkedAt": "2026-12-13T12:15:31.968Z",
+        "phases": {
+          "search": "error"
+        },
+        "status": "access_restricted",
+        "variant": "upstream",
+        "index": 356
+      },
+      {
+        "name": "书苑书屋3",
+        "url": "https://syosetu.org/",
+        "checkedAt": "2026-12-13T12:15:33.282Z",
+        "phases": {
+          "search": "error"
+        },
+        "status": "access_restricted",
+        "variant": "upstream",
+        "index": 368
+      },
+      {
+        "name": "书迷楼书",
+        "url": "https://www.shumilou.co/",
+        "checkedAt": "2026-12-13T12:15:34.152Z",
+        "phases": {
+          "search": "error"
+        },
+        "status": "access_restricted",
+        "variant": "upstream",
+        "index": 378
+      },
+      {
+        "name": "二小说书",
+        "url": "https://m.sdhear.com",
+        "checkedAt": "2026-12-13T12:15:34.941Z",
+        "phases": {
+          "search": "error"
+        },
+        "status": "network_inconclusive",
+        "variant": "upstream",
+        "index": 384
+      },
+      {
+        "name": "五二书库1",
+        "url": "https://po.net",
+        "checkedAt": "2026-12-13T12:15:35.298Z",
+        "phases": {
+          "search": "success",
+          "detail": "success",
+          "toc": "success",
+          "content": "success"
+        },
+        "status": "pages_not_chapters",
+        "variant": "upstream",
+        "index": 391
+      },
+      {
+        "name": "亿软网吧1",
+        "url": "https://www.iyruan.com/",
+        "checkedAt": "2026-12-13T12:15:35.761Z",
+        "phases": {
+          "search": "error"
+        },
+        "status": "network_inconclusive",
+        "variant": "upstream",
+        "index": 412
+      },
+      {
+        "name": "何所忆网",
+        "url": "https://www.baokuzw.com",
+        "checkedAt": "2026-12-13T12:15:45.589Z",
+        "phases": {
+          "search": "error"
+        },
+        "status": "access_restricted",
+        "variant": "upstream",
+        "index": 428
+      },
+      {
+        "name": "偶遇小说",
+        "url": "https://m.oue8.com",
+        "checkedAt": "2026-12-13T12:15:50.347Z",
+        "phases": {
+          "search": "error"
+        },
+        "status": "access_restricted",
+        "variant": "upstream",
+        "index": 431
+      },
+      {
+        "name": "全本免费",
+        "url": "https://m.qbmfxs.com",
+        "checkedAt": "2026-12-13T12:15:52.959Z",
+        "phases": {
+          "search": "error"
+        },
+        "status": "network_inconclusive",
+        "variant": "upstream",
+        "index": 442
+      },
+      {
+        "name": "全本小说12",
+        "url": "https://www.heenee.com/",
+        "checkedAt": "2026-12-13T12:15:58.701Z",
+        "phases": {
+          "search": "error"
+        },
+        "status": "unconfirmed",
+        "variant": "upstream",
+        "index": 456
+      },
+      {
+        "name": "全本小说18",
+        "url": "https://www.quanben.net",
+        "checkedAt": "2026-12-13T12:16:03.700Z",
+        "phases": {
+          "search": "error"
+        },
+        "status": "access_restricted",
+        "variant": "upstream",
+        "index": 462
+      },
+      {
+        "name": "全本小说19",
+        "url": "https://www.quanbenba.com/",
+        "checkedAt": "2026-12-13T12:16:05.230Z",
+        "phases": {
+          "search": "error"
+        },
+        "status": "unconfirmed",
+        "variant": "upstream",
+        "index": 463
+      },
+      {
+        "name": "华丽家族",
+        "url": "https://www.hljzc.cc",
+        "checkedAt": "2026-12-13T12:16:05.646Z",
+        "phases": {
+          "search": "error"
+        },
+        "status": "access_restricted",
+        "variant": "upstream",
+        "index": 509
+      },
+      {
+        "name": "吉内斯小",
+        "url": "https://www.jnsxs.com",
+        "checkedAt": "2026-12-13T12:16:06.173Z",
+        "phases": {
+          "search": "success",
+          "detail": "success",
+          "toc": "success",
+          "content": "success"
+        },
+        "status": "selected",
+        "variant": "upstream",
+        "index": 533
+      },
+      {
+        "name": "品书斋书",
+        "url": "https://www.pinshuzhai.com",
+        "checkedAt": "2026-12-13T12:16:07.146Z",
+        "phases": {
+          "search": "success",
+          "detail": "success",
+          "toc": "success",
+          "content": "error"
+        },
+        "status": "unconfirmed",
+        "variant": "upstream",
+        "index": 551
+      },
+      {
+        "name": "哎呦文学",
+        "url": "https://www.auwxw.com",
+        "checkedAt": "2026-12-13T12:16:08.268Z",
+        "phases": {
+          "search": "error"
+        },
+        "status": "empty_result",
+        "variant": "upstream",
+        "index": 553
+      },
+      {
+        "name": "土豆小说",
+        "url": "https://spudnovel.com",
+        "checkedAt": "2026-12-13T12:16:17.446Z",
+        "phases": {
+          "search": "error"
+        },
+        "status": "access_restricted",
+        "variant": "upstream",
+        "index": 576
+      },
+      {
+        "name": "土豪小说",
+        "url": "https://www.yeziwx.com",
+        "checkedAt": "2026-12-13T12:16:21.882Z",
+        "phases": {
+          "search": "error"
+        },
+        "status": "network_inconclusive",
+        "variant": "upstream",
+        "index": 577
+      },
+      {
+        "name": "基本中文2",
+        "url": "https://www.156zwcc.cc",
+        "checkedAt": "2026-12-13T12:16:23.397Z",
+        "phases": {
+          "search": "success",
+          "detail": "success",
+          "toc": "success",
+          "content": "success"
+        },
+        "status": "quality_review",
+        "variant": "upstream",
+        "index": 583
+      },
+      {
+        "name": "基本中文3",
+        "url": "https://www.156zwdd.cc",
+        "checkedAt": "2026-12-13T12:16:37.994Z",
+        "phases": {
+          "search": "success",
+          "detail": "success",
+          "toc": "success",
+          "content": "success"
+        },
+        "status": "quality_review",
+        "variant": "upstream",
+        "index": 584
+      },
+      {
+        "name": "壁落小说1",
+        "url": "https://wap.biquluo.info",
+        "checkedAt": "2026-12-13T12:16:45.172Z",
+        "phases": {
+          "search": "success",
+          "detail": "success",
+          "toc": "success",
+          "content": "success"
+        },
+        "status": "duplicate_target",
+        "variant": "upstream",
+        "index": 586
+      },
+      {
+        "name": "壁落小说2",
+        "url": "https://wap.biquluo.la/",
+        "checkedAt": "2026-12-13T12:16:57.060Z",
+        "phases": {
+          "search": "success",
+          "detail": "success",
+          "toc": "success",
+          "content": "success"
+        },
+        "status": "selected",
+        "variant": "upstream",
+        "index": 587
+      },
+      {
+        "name": "多多书院4",
+        "url": "https://www.txtduo.net/",
+        "checkedAt": "2026-12-13T12:16:57.543Z",
+        "phases": {
+          "search": "error"
+        },
+        "status": "unconfirmed",
+        "variant": "upstream",
+        "index": 593
+      },
+      {
+        "name": "大文学小",
+        "url": "https://www.dawenxue.net/",
+        "checkedAt": "2026-12-13T12:17:04.705Z",
+        "phases": {
+          "search": "error"
+        },
+        "status": "unconfirmed",
+        "variant": "upstream",
+        "index": 608
+      },
+      {
+        "name": "大文学阅",
+        "url": "https://www.ssdzgj.com/",
+        "checkedAt": "2026-12-13T12:17:11.266Z",
+        "phases": {
+          "search": "error"
+        },
+        "status": "unconfirmed",
+        "variant": "upstream",
+        "index": 609
+      },
+      {
+        "name": "天域小说6",
+        "url": "https://www.tycqzw.com",
+        "checkedAt": "2026-12-13T12:17:14.914Z",
+        "phases": {
+          "search": "error"
+        },
+        "status": "network_inconclusive",
+        "variant": "upstream",
+        "index": 626
+      },
+      {
+        "name": "天域小说7",
+        "url": "https://www.tycqzw.la",
+        "checkedAt": "2026-12-13T12:17:20.077Z",
+        "phases": {
+          "search": "error"
+        },
+        "status": "network_inconclusive",
+        "variant": "upstream",
+        "index": 627
+      },
+      {
+        "name": "天集中文",
+        "url": "https://www.tianjizw.com",
+        "checkedAt": "2026-12-13T12:17:21.977Z",
+        "phases": {
+          "search": "error"
+        },
+        "status": "access_restricted",
+        "variant": "upstream",
+        "index": 642
+      },
+      {
+        "name": "奇猫中文",
+        "url": "https://www.qimaozw.com",
+        "checkedAt": "2026-12-13T12:17:26.879Z",
+        "phases": {
+          "search": "error"
+        },
+        "status": "access_restricted",
+        "variant": "upstream",
+        "index": 658
+      },
+      {
+        "name": "完本小说4",
+        "url": "https://www.wbxs.org",
+        "checkedAt": "2026-12-13T12:17:28.589Z",
+        "phases": {
+          "search": "error"
+        },
+        "status": "empty_result",
+        "variant": "upstream",
+        "index": 673
+      },
+      {
+        "name": "小原小说",
+        "url": "https://m.min-yuan.com",
+        "checkedAt": "2026-12-13T12:17:29.225Z",
+        "phases": {
+          "search": "error"
+        },
+        "status": "access_restricted",
+        "variant": "upstream",
+        "index": 681
+      },
+      {
+        "name": "小说阅读2",
+        "url": "https://www.95590.org",
+        "checkedAt": "2026-12-13T12:17:30.815Z",
+        "phases": {
+          "search": "error"
+        },
+        "status": "access_restricted",
+        "variant": "upstream",
+        "index": 738
+      },
+      {
+        "name": "小说阅读3",
+        "url": "https://www.readnovel.com",
+        "checkedAt": "2026-12-13T12:17:39.209Z",
+        "status": "rule_or_engine_error",
+        "variant": "upstream",
+        "index": 739
+      },
+      {
+        "name": "就爱读小1",
+        "url": "https://m.92dxs.org",
+        "checkedAt": "2026-12-13T12:17:40.157Z",
+        "phases": {
+          "search": "success",
+          "detail": "success",
+          "toc": "success",
+          "content": "success"
+        },
+        "status": "duplicate_target",
+        "variant": "upstream",
+        "index": 747
+      },
+      {
+        "name": "全本小说21",
+        "url": "https://www.wanbenxs.cc",
+        "checkedAt": "2026-12-13T12:16:28.556Z",
+        "phases": {
+          "search": "success",
+          "detail": "success",
+          "toc": "success",
+          "content": "success"
+        },
+        "status": "selected",
+        "variant": "adjusted",
+        "index": 465
+      },
+      {
+        "name": "开心文学2",
+        "url": "https://www.kxwx.org",
+        "checkedAt": "2026-12-13T12:18:11.327Z",
+        "phases": {
+          "search": "success",
+          "detail": "success",
+          "toc": "success",
+          "content": "success"
+        },
+        "status": "selected",
+        "variant": "adjusted",
+        "index": 780
+      },
+      {
+        "name": "三三言情",
+        "url": "https://m.x33yq.org",
+        "checkedAt": "2026-12-13T12:18:52.418Z",
+        "phases": {
+          "search": "error"
+        },
+        "status": "unconfirmed",
+        "variant": "upstream",
+        "index": 214
+      },
+      {
+        "name": "三八小说1",
+        "url": "https://m.38xs.com/",
+        "checkedAt": "2026-12-13T12:18:52.493Z",
+        "phases": {
+          "search": "error"
+        },
+        "status": "unconfirmed",
+        "variant": "upstream",
+        "index": 277
+      },
+      {
+        "name": "不爱小说",
+        "url": "https://m.20xs.org",
+        "checkedAt": "2026-12-13T12:18:52.563Z",
+        "phases": {
+          "search": "error"
+        },
+        "status": "unconfirmed",
+        "variant": "upstream",
+        "index": 284
+      },
+      {
+        "name": "书海阁子1",
+        "url": "https://m.shuhaige.net/",
+        "checkedAt": "2026-12-13T12:18:52.629Z",
+        "phases": {
+          "search": "error"
+        },
+        "status": "unconfirmed",
+        "variant": "upstream",
+        "index": 360
+      },
+      {
+        "name": "基本中文3",
+        "url": "https://www.156zwdd.cc",
+        "checkedAt": "2026-12-13T12:18:55.279Z",
+        "phases": {
+          "search": "success",
+          "detail": "success",
+          "toc": "success",
+          "content": "success"
+        },
+        "status": "title_mismatch",
+        "variant": "adjusted",
+        "index": 584
+      },
+      {
+        "name": "基本中文3",
+        "url": "https://www.156zwdd.cc",
+        "checkedAt": "2026-12-13T12:20:47.140Z",
+        "phases": {
+          "search": "success",
+          "detail": "success",
+          "toc": "success",
+          "content": "success"
+        },
+        "status": "selected",
+        "variant": "adjusted",
+        "index": 584
+      },
+      {
+        "name": "笔下文学5",
+        "url": "https://www.bxwx.co",
+        "checkedAt": "2026-12-13T12:19:41.587Z",
+        "phases": {
+          "search": "error"
+        },
+        "status": "empty_result",
+        "variant": "upstream",
+        "index": 1282
+      },
+      {
+        "name": "笔下文学7",
+        "url": "https://www.bxwx5.cc/",
+        "checkedAt": "2026-12-13T12:19:41.662Z",
+        "phases": {
+          "search": "error"
+        },
+        "status": "access_restricted",
+        "variant": "upstream",
+        "index": 1284
+      },
+      {
+        "name": "笔尚小说1",
+        "url": "https://www.bsxiaoshuo.com",
+        "checkedAt": "2026-12-13T12:19:41.731Z",
+        "phases": {
+          "search": "error"
+        },
+        "status": "unconfirmed",
+        "variant": "upstream",
+        "index": 1295
+      },
+      {
+        "name": "篱笆文学1",
+        "url": "https://m.libahao.com",
+        "checkedAt": "2026-12-13T12:19:41.796Z",
+        "phases": {
+          "search": "error"
+        },
+        "status": "access_restricted",
+        "variant": "upstream",
+        "index": 1320
+      },
+      {
+        "name": "米读小说4",
+        "url": "https://www.nsdkh.com/",
+        "checkedAt": "2026-12-13T12:19:45.610Z",
+        "phases": {
+          "search": "error"
+        },
+        "status": "unconfirmed",
+        "variant": "upstream",
+        "index": 1326
+      },
+      {
+        "name": "精华书阁",
+        "url": "https://m.jhsssd.com",
+        "checkedAt": "2026-12-13T12:19:50.504Z",
+        "phases": {
+          "search": "error"
+        },
+        "status": "access_restricted",
+        "variant": "upstream",
+        "index": 1327
+      },
+      {
+        "name": "系统小说",
+        "url": "https://xitongliu.cn",
+        "checkedAt": "2026-12-13T12:19:51.492Z",
+        "phases": {
+          "search": "error"
+        },
+        "status": "access_restricted",
+        "variant": "upstream",
+        "index": 1334
+      },
+      {
+        "name": "经典书库1",
+        "url": "https://www.jingdianbook.com",
+        "checkedAt": "2026-12-13T12:19:51.659Z",
+        "phases": {
+          "search": "error"
+        },
+        "status": "empty_result",
+        "variant": "upstream",
+        "index": 1340
+      },
+      {
+        "name": "网阅完本",
+        "url": "https://www.beiwobook.cc",
+        "checkedAt": "2026-12-13T12:19:54.938Z",
+        "phases": {
+          "search": "error"
+        },
+        "status": "access_restricted",
+        "variant": "upstream",
+        "index": 1352
+      },
+      {
+        "name": "落霞小说1",
+        "url": "https://luoxiadushu.com",
+        "checkedAt": "2026-12-13T12:19:58.864Z",
+        "status": "network_inconclusive",
+        "variant": "upstream",
+        "index": 1387
+      },
+      {
+        "name": "落霞小说2",
+        "url": "https://www.luoxia.com",
+        "checkedAt": "2026-12-13T12:20:00.698Z",
+        "phases": {
+          "search": "error"
+        },
+        "status": "empty_result",
+        "variant": "upstream",
+        "index": 1388
+      },
+      {
+        "name": "读书网书2",
+        "url": "https://www.dushu.com",
+        "checkedAt": "2026-12-13T12:20:01.598Z",
+        "phases": {
+          "search": "error"
+        },
+        "status": "empty_result",
+        "variant": "upstream",
+        "index": 1428
+      },
+      {
+        "name": "豆花文学2",
+        "url": "https://www.douhuawenxue.com",
+        "checkedAt": "2026-12-13T12:20:05.174Z",
+        "phases": {
+          "search": "success",
+          "detail": "success",
+          "toc": "success",
+          "content": "success"
+        },
+        "status": "redirect_to_homepage",
+        "variant": "upstream",
+        "index": 1438
+      },
+      {
+        "name": "趣书吧书",
+        "url": "https://www.39shuwu.com/",
+        "checkedAt": "2026-12-13T12:20:11.519Z",
+        "phases": {
+          "search": "error"
+        },
+        "status": "unconfirmed",
+        "variant": "upstream",
+        "index": 1449
+      },
+      {
+        "name": "轩宇阅读",
+        "url": "https://www.xyyuedu.com",
+        "checkedAt": "2026-12-13T12:20:13.238Z",
+        "phases": {
+          "search": "success",
+          "detail": "success",
+          "toc": "success",
+          "content": "error"
+        },
+        "status": "unconfirmed",
+        "variant": "upstream",
+        "index": 1453
+      },
+      {
+        "name": "轻小说小",
+        "url": "https://minipapi.sfacg.com",
+        "checkedAt": "2026-12-13T12:20:21.278Z",
+        "phases": {
+          "search": "success",
+          "detail": "success",
+          "toc": "success",
+          "content": "success"
+        },
+        "status": "retested_without_auth",
+        "variant": "upstream",
+        "index": 1461
+      },
+      {
+        "name": "追书网书",
+        "url": "https://www.zhuishu.com",
+        "checkedAt": "2026-12-13T12:20:30.366Z",
+        "phases": {
+          "search": "success",
+          "detail": "success",
+          "toc": "error"
+        },
+        "status": "rule_or_engine_error",
+        "variant": "upstream",
+        "index": 1475
+      },
+      {
+        "name": "酷书阁小",
+        "url": "https://www.kushuge.com",
+        "checkedAt": "2026-12-13T12:20:36.742Z",
+        "phases": {
+          "search": "success",
+          "detail": "success",
+          "toc": "success",
+          "content": "success"
+        },
+        "status": "selected",
+        "variant": "upstream",
+        "index": 1486
+      },
+      {
+        "name": "键盘小说3",
+        "url": "https://www.jianpan.la",
+        "checkedAt": "2026-12-13T12:20:38.210Z",
+        "phases": {
+          "search": "error"
+        },
+        "status": "network_inconclusive",
+        "variant": "upstream",
+        "index": 1497
+      },
+      {
+        "name": "阅读书屋2",
+        "url": "https://www.vikbook.com/",
+        "checkedAt": "2026-12-13T12:20:44.531Z",
+        "phases": {
+          "search": "success",
+          "detail": "success",
+          "toc": "success",
+          "content": "success"
+        },
+        "status": "unconfirmed",
+        "variant": "upstream",
+        "index": 1516
+      },
+      {
+        "name": "轻小说小",
+        "url": "https://minipapi.sfacg.com",
+        "checkedAt": "2026-12-13T12:23:04.103Z",
+        "phases": {
+          "search": "success",
+          "detail": "success",
+          "toc": "success",
+          "content": "success"
+        },
+        "status": "selected",
+        "variant": "adjusted",
+        "index": 1461
+      }
+    ]
+  },
+  "removed": [
+    {
+      "name": "壁落小说",
+      "url": "https://wap.biquluo.la/",
+      "reportedDate": "2026-12-13",
+      "reason": "用户报告网站检测失效，未提供具体客户端报错",
+      "status": "quarantined_app_report",
+      "serverRecheck": {
+        "checkedAt": "2026-12-13T12:32:26.384Z",
+        "phases": {
+          "search": "error"
+        },
+        "httpStatus": 301,
+        "reason": "搜索重定向后未获得有效结果，不能据此认定永久停站。"
+      },
+      "relatedHosts": [
+        "biquluo.la",
+        "biquluo.info"
+      ],
+      "previousServerCheck": {
+        "name": "壁落小说",
+        "url": "https://wap.biquluo.la/",
+        "checkedAt": "2026-12-13T12:16:57.060Z",
+        "status": "server_sample_passed",
+        "phases": {
+          "search": "success",
+          "detail": "success",
+          "toc": "success",
+          "content": "success"
+        },
+        "engineStatus": "anonymous_candidate",
+        "keyword": "我的",
+        "sourceSha256": "8b1cc222e329895e603ad612f063c44f336bc79825351083ffc6793a1e42f49e",
+        "testedRuleSha256": "795bcfffc0e50c8f8ea1eb253cce3d16b921472b93c5cc7ad4ff1ae6ad3ff82a",
+        "androidVerifiedThisRound": false,
+        "chapterCount": 69,
+        "firstTitles": [
+          "第1章 五星差评的开局",
+          "第2章 离谱的数据面板",
+          "第3章 太阳神瞳到手",
+          "第4章 真假“太阳之子”",
+          "第5章 妖兽都市"
+        ],
+        "contentLengths": [
+          2236,
+          2088
+        ],
+        "requests": [
+          {
+            "phase": "toc",
+            "url": "https://www.biquluo.la/186/186933/",
+            "effectiveUrl": "https://www.biquluo.la/186/186933/",
+            "httpStatus": 200,
+            "nextPageLinks": [],
+            "hasPaginationRule": false,
+            "bodySha256": "fc7a60291c3d6abd2bdb9c5d97ef1a77afb6aa6b5c0d7859cc8af03b58974242"
+          },
+          {
+            "phase": "content",
+            "url": "https://www.biquluo.la/186/186933/70851320.html",
+            "effectiveUrl": "https://www.biquluo.la/186/186933/70851320.html",
+            "httpStatus": 200,
+            "nextPageLinks": [],
+            "hasPaginationRule": false,
+            "bodySha256": "af4dadb6fb417e683ee1861bb16a4ce1dc513b52a8dc97793d2506efad7d4d3b"
+          },
+          {
+            "phase": "content",
+            "url": "https://www.biquluo.la/186/186933/70851321.html",
+            "effectiveUrl": "https://www.biquluo.la/186/186933/70851321.html",
+            "httpStatus": 200,
+            "nextPageLinks": [],
+            "hasPaginationRule": false,
+            "bodySha256": "2a99da75fbd2cf9cb1e8708484d629da3e365b2602d6dc566f44077d8d418120"
+          }
+        ],
+        "paginationFollowups": []
+      }
+    }
   ]
 }

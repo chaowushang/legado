@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T12:23:23.004Z",
+  "generatedAt": "2026-12-13T12:34:19.758Z",
   "notice": "规则来源与原作者归属保留于原链接。本仓库整理与修订规则，不收录小说正文，不对第三方规则授予新许可。",
   "sources": [
     {
@@ -675,13 +675,15 @@
     {
       "name": "壁落小说",
       "url": "https://wap.biquluo.la/",
-      "active": true,
+      "active": false,
       "upstream": "https://raw.githubusercontent.com/luanmuc/legado-book-sources/main/books.json",
       "upstreamFileSha256": "657fd17c2bf106baf04ffe48909a48ef21bce776d1b32a48b4108830f7355ac2",
       "originalCandidateIndex": 587,
       "originalName": "壁落小说2",
       "fix": null,
-      "checkedAt": "2026-12-13T12:16:57.060Z"
+      "checkedAt": "2026-12-13T12:16:57.060Z",
+      "retiredDate": "2026-12-13",
+      "reason": "用户报告网站检测失效，未提供具体客户端报错"
     },
     {
       "name": "全本小说网（wanbenxs.cc）",
@@ -737,6 +739,16 @@
       "originalName": "轻小说小",
       "fix": "移除固定认证头，重测公开内容",
       "checkedAt": "2026-12-13T12:23:04.103Z"
+    },
+    {
+      "name": "天天看小说（繁）",
+      "url": "https://ttks.tw/",
+      "active": true,
+      "upstream": "https://raw.githubusercontent.com/luanmuc/legado-book-sources/main/books.json",
+      "originalCandidateIndex": 635,
+      "originalName": "天天小说2",
+      "upstreamFileSha256": "657fd17c2bf106baf04ffe48909a48ef21bce776d1b32a48b4108830f7355ac2",
+      "checkedAt": "2026-12-13T12:32:26.470Z"
     }
   ],
   "additionalRepositoriesReviewed": [
