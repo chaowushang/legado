@@ -985,5 +985,517 @@
     },
     "searchUrl": "https://www.xs8.cn/so/{{key}}",
     "weight": 0
+  },
+  {
+    "bookSourceComment": "2026-12-13 服务器抽样通过，未在 Android 复测。来源 https://github.com/luanmuc/legado-book-sources\n带部分☺☺书籍",
+    "bookSourceGroup": "💠 综合",
+    "bookSourceName": "就爱读小说网",
+    "bookSourceType": 0,
+    "bookSourceUrl": "https://m.w2dxs.net",
+    "customButton": false,
+    "customOrder": 22,
+    "enabled": true,
+    "enabledCookieJar": true,
+    "enabledExplore": false,
+    "eventListener": false,
+    "exploreUrl": "玄幻::/list/1.html\n武侠::/list/2.html\n都市::/list/3.html\n历史::/list/4.html\n网游::/list/6.html\n科幻::/list/7.html\n恐怖::/list/8.html\n完本::/wanben/index.html\n排行::/top/lastupdate.html",
+    "lastUpdateTime": 1797164603114,
+    "respondTime": 8745,
+    "ruleBookInfo": {
+      "author": "meta[property=\"og:novel:author\"]@content",
+      "canReName": "",
+      "coverUrl": "meta[property=\"og:image\"]@content",
+      "init": "head",
+      "intro": "meta[property=\"og:description\"]@content",
+      "kind": "meta[property~=(category|status|click_cnt)]@content",
+      "lastChapter": "{{@@meta[property=\"og:novel:latest_chapter_name\"]@content}} {{@@meta[property=\"og:novel:update_time\"]@content}}",
+      "name": "meta[property=\"og:novel:book_name\"]@content",
+      "tocUrl": "/ajaxService?action=chapterlist&articleno={{String(baseUrl).match(/\\d+(?=\\.)/)[0]}}&index=0&size=99999&sort=1"
+    },
+    "ruleContent": {
+      "content": "#nr p@html",
+      "nextContentUrl": "text.下一页@href"
+    },
+    "ruleExplore": {
+      "author": "span.0@text##^-",
+      "bookList": "div.1@table",
+      "bookUrl": "a.0@href",
+      "coverUrl": "img@src",
+      "kind": "span.1@text",
+      "lastChapter": "a.2@text",
+      "name": "a.1@text"
+    },
+    "ruleSearch": {
+      "author": ".author@text##作者：",
+      "bookList": ".waps_one",
+      "bookUrl": "a.0@href",
+      "checkKeyWord": "我的",
+      "kind": "span@ownText",
+      "lastChapter": ".genxin>a@text",
+      "name": ".waps_name@text",
+      "wordCount": ""
+    },
+    "ruleToc": {
+      "chapterList": "items",
+      "chapterName": "chaptername",
+      "chapterUrl": "url",
+      "formatJs": "",
+      "isPay": "",
+      "isVip": "isvip",
+      "isVolume": "",
+      "nextTocUrl": "",
+      "preUpdateJs": "",
+      "updateTime": "{{$.size}}字 {{$.modifytime||$.postdate}}##T(\\d)## $1"
+    },
+    "searchUrl": "https://m.w2dxs.net/search/{{key}}.html",
+    "weight": 0
+  },
+  {
+    "bookSourceComment": "2026-12-13 服务器抽样通过，未在 Android 复测。来源 https://github.com/luanmuc/legado-book-sources\n",
+    "bookSourceGroup": "💠 综合",
+    "bookSourceName": "御宅屋",
+    "bookSourceType": 0,
+    "bookSourceUrl": "https://m.ibbxs.com/",
+    "customButton": false,
+    "customOrder": 23,
+    "enabled": true,
+    "enabledCookieJar": false,
+    "enabledExplore": false,
+    "eventListener": false,
+    "exploreUrl": "[{\"title\":\"分类\",\"url\":\"\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":1}},{\"title\":\"玄幻\",\"url\":\"/wapsort/1_{{page}}.html\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.25}},{\"title\":\"武侠\",\"url\":\"/wapsort/2_{{page}}.html\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.25}},{\"title\":\"言情\",\"url\":\"/wapsort/3_{{page}}.html\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.25}},{\"title\":\"穿越\",\"url\":\"/wapsort/4_{{page}}.html\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.25}},{\"title\":\"耽美\",\"url\":\"/wapsort/9_{{page}}.html\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.25}},{\"title\":\"高辣\",\"url\":\"/wapsort/11_{{page}}.html\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.25}},{\"title\":\"百合\",\"url\":\"/wapsort/15_{{page}}.html\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.25}},{\"title\":\"其他\",\"url\":\"/wapsort/16_{{page}}.html\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.25}},\n{\"title\":\"……\",\"url\":\"\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.25}}]",
+    "header": "{\"User-Agent\":\"Mozilla/5.0 (Android 12; Mobile; rv:108.0) Gecko/108.0 Firefox/108.0\"}",
+    "lastUpdateTime": 1797164603115,
+    "respondTime": 35855,
+    "ruleBookInfo": {
+      "author": "h2.-1@text",
+      "init": "",
+      "intro": "pre@html##[^\\u4e00-\\u9fa5]*\\.[^\\u4e00-\\u9fa5]+\\.[^\\u4e00-\\u9fa5]+|（[^\\u4e00-\\u9fa5]*\\.[^\\u4e00-\\u9fa5]+\\.[^\\u4e00-\\u9fa5]+）|[^\\u4e00-\\u9fa5]+阯發布頁",
+      "kind": ".article_info_td@div.1@a@text",
+      "lastChapter": ".article_info_td@div.2@a@text",
+      "name": ".h_nav_items@li.1@text",
+      "tocUrl": "#ls0@a@href||[style=\"color:red;\"]@href",
+      "wordCount": "span#size@text"
+    },
+    "ruleContent": {
+      "content": "div#nr1@html##[^\\u4e00-\\u9fa5]*\\.[^\\u4e00-\\u9fa5]+\\.[^\\u4e00-\\u9fa5]+|（[^\\u4e00-\\u9fa5]*\\.[^\\u4e00-\\u9fa5]+\\.[^\\u4e00-\\u9fa5]+）|[^\\u4e00-\\u9fa5]+阯發布頁"
+    },
+    "ruleExplore": {
+      "bookList": ""
+    },
+    "ruleSearch": {
+      "author": "p.0@strong@text",
+      "bookList": ".common-bookele",
+      "bookUrl": "a@href",
+      "checkKeyWord": "",
+      "intro": ".abstract@html##[^\\u4e00-\\u9fa5]*\\.[^\\u4e00-\\u9fa5]+\\.[^\\u4e00-\\u9fa5]+|（[^\\u4e00-\\u9fa5]*\\.[^\\u4e00-\\u9fa5]+\\.[^\\u4e00-\\u9fa5]+）|[^\\u4e00-\\u9fa5]+阯發布頁",
+      "kind": "p!0@text##栏目：|更新时间：|标签：",
+      "name": ".articlename@text||h3@a@text"
+    },
+    "ruleToc": {
+      "chapterList": "li@a",
+      "chapterName": "text##[^\\u4e00-\\u9fa5]*\\.[^\\u4e00-\\u9fa5]+\\.[^\\u4e00-\\u9fa5]+|（[^\\u4e00-\\u9fa5]*\\.[^\\u4e00-\\u9fa5]+\\.[^\\u4e00-\\u9fa5]+）|[^\\u4e00-\\u9fa5]+阯發布頁",
+      "chapterUrl": "href"
+    },
+    "searchUrl": "s.php,{\n  \"method\": \"POST\",\n  \"body\": \"type=articlename&s={{key}}\"\n}",
+    "weight": 0
+  },
+  {
+    "ruleContent": {
+      "replaceRegex": "##.*未完.*下一.*阅读.*|.*{{book.name}}.*",
+      "content": "#chaptercontent@p@html",
+      "sourceRegex": "",
+      "nextContentUrl": "text.下一页@href",
+      "webJs": ""
+    },
+    "respondTime": 180000,
+    "ruleSearch": {
+      "checkKeyWord": null,
+      "intro": "tag.p.1@text",
+      "bookList": ".book-list-1",
+      "name": "tag.a.1@text",
+      "coverUrl": "img@data-src",
+      "author": "tag.p.0@text##\\s\\/\\s文",
+      "lastChapter": "",
+      "kind": "tag.span.1@text&&tag.span.3@text",
+      "wordCount": "tag.span.2@text",
+      "bookUrl": "tag.a.0@href"
+    },
+    "bookSourceType": 0,
+    "bookUrlPattern": "",
+    "bookSourceName": "吉内斯小说",
+    "ruleBookInfo": {
+      "intro": "[property=\"og:description\"]@content",
+      "coverUrl": "[property=\"og:image\"]@content",
+      "name": "[property=\"og:novel:book_name\"]@content",
+      "tocUrl": "text.全部章节目录@href",
+      "lastChapter": "[property~=las?test_chapter_name]@content",
+      "author": "[property=\"og:novel:author\"]@content",
+      "kind": "[property~=category|status|update_time]@content",
+      "wordCount": ""
+    },
+    "weight": 60,
+    "ruleExplore": {
+      "intro": "",
+      "bookList": "",
+      "name": "",
+      "coverUrl": "",
+      "lastChapter": "",
+      "author": "",
+      "kind": "",
+      "bookUrl": ""
+    },
+    "ruleToc": {
+      "updateTime": "",
+      "chapterList": ".am-list-news-bd@ul@li@a",
+      "chapterName": "text",
+      "isVip": "",
+      "chapterUrl": "href",
+      "nextTocUrl": "option@value"
+    },
+    "customOrder": 24,
+    "bookSourceUrl": "https://www.jnsxs.com",
+    "providerType": 0,
+    "exploreUrl": "搜::/",
+    "modificationDate": 1795566520553.913,
+    "bookSourceGroup": "💠 综合",
+    "enabledExplore": false,
+    "lastUpdateTime": 1797164603119,
+    "enabled": true,
+    "searchUrl": "/search/?searchkey={{key}}",
+    "cloudRecordID": "3D01B7FC-F3E7-42DD-BEA2-CD6B27157855",
+    "header": "{\"User-Agent\":\"Mozilla/5.0 (Linux; U; Android 13; zh-Hans-CN; PFJM10 Build/TP1A.251121.001) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/140.0.4896.58 Quark/10.0.6.960 Mobile Safari/537.36\",\"Accept-Language\":\"zh-CN,zh;q=0.9,en-US;q=0.8,en;q=0.7\"}",
+    "comment": "// 健康度:僵尸 最后更新2025-11-11",
+    "bookSourceComment": "2026-12-13 服务器抽样通过，未在 Android 复测。来源 https://github.com/luanmuc/legado-book-sources\n"
+  },
+  {
+    "bookSourceGroup": "💠 综合",
+    "bookSourceName": "壁落小说",
+    "bookSourceType": 0,
+    "bookSourceUrl": "https://wap.biquluo.la/",
+    "customButton": false,
+    "customOrder": 25,
+    "enabled": true,
+    "enabledCookieJar": true,
+    "enabledExplore": false,
+    "eventListener": false,
+    "exploreUrl": "[{\"title\":\"玄幻小说\",\"url\":\"https://www.biquluo.info/xiaoshuodaquan/1.html\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},{\"title\":\"仙侠小说\",\"url\":\"https://www.biquluo.info/xiaoshuodaquan/2.html\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},{\"title\":\"都市小说\",\"url\":\"https://www.biquluo.info/xiaoshuodaquan/3.html\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},{\"title\":\"历史小说\",\"url\":\"https://www.biquluo.info/xiaoshuodaquan/4.html\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},{\"title\":\"网游小说\",\"url\":\"https://www.biquluo.info/xiaoshuodaquan/5.html\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},{\"title\":\"科幻小说\",\"url\":\"https://www.biquluo.info/xiaoshuodaquan/6.html\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},{\"title\":\"灵异小说\",\"url\":\"https://www.biquluo.info/xiaoshuodaquan/7.html\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},{\"title\":\"其它小说\",\"url\":\"https://www.biquluo.info/xiaoshuodaquan/8.html\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}}]",
+    "lastUpdateTime": 1797164603119,
+    "respondTime": 10816,
+    "ruleBookInfo": {
+      "author": "//p[1]/a/text()",
+      "coverUrl": "//div[@id='fmimg']/img/@src",
+      "intro": "//div[@id='intro']/text()",
+      "kind": "//div[@id='info']/p[3]/text()",
+      "lastChapter": "//div[@id='info']/p[4]/a/text()",
+      "wordCount": ""
+    },
+    "ruleContent": {
+      "content": "//div[@id='content']/text()",
+      "title": "//h1/text()"
+    },
+    "ruleExplore": {
+      "bookList": "//div[@class='novellist']/ul/li",
+      "bookUrl": "/a/@href",
+      "name": "/a/text()"
+    },
+    "ruleSearch": {
+      "author": "/span[3]/a/text()",
+      "bookList": "//div[@class=\"novelslist2\"]/ul/li[position() > 1]",
+      "bookUrl": "/span[2]/a/@href",
+      "kind": "/span[5]/text()",
+      "lastChapter": "/span[4]/a/text()",
+      "name": "/span[2]/a/text()"
+    },
+    "ruleToc": {
+      "chapterList": "//div[@id='list']/dl/dd[position()>=13]",
+      "chapterName": "/a/text()",
+      "chapterUrl": "/a/@href"
+    },
+    "searchUrl": "https://www.biquluo.info/search.html?name={{key}}",
+    "weight": 0,
+    "bookSourceComment": "2026-12-13 服务器抽样通过，未在 Android 复测。来源 https://github.com/luanmuc/legado-book-sources\n"
+  },
+  {
+    "bookSourceName": "全本小说网（wanbenxs.cc）",
+    "bookSourceUrl": "https://www.wanbenxs.cc",
+    "bookSourceGroup": "💠 综合",
+    "bookSourceType": 0,
+    "bookSourceComment": "2026-12-13 服务器抽样通过，未在 Android 复测。来源 https://github.com/luanmuc/legado-book-sources\n全本小说网（xbiquge 系模板）。搜索、详情、目录、正文全为服务端渲染，无需登录、无 VIP。站点自身偶发「章节内容缺失」，书源会自动重试并按 _1/_2 分页拼接；多次失败才提示。",
+    "bookUrlPattern": "https?://www\\.wanbenxs\\.cc/xs/\\d+/?",
+    "enabled": true,
+    "enabledExplore": false,
+    "header": "{\"User-Agent\":\"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36\",\"Accept-Language\":\"zh-CN,zh;q=0.9\"}",
+    "searchUrl": "https://www.wanbenxs.cc/search/?searchkey={{key}}",
+    "ruleSearch": {
+      "bookList": "@css:#hotcontent .item",
+      "name": "@css:dt a@text",
+      "author": "@css:.btm a@text",
+      "intro": "@css:dd@text",
+      "coverUrl": "@css:img@data-original",
+      "bookUrl": "@css:dt a@href"
+    },
+    "exploreUrl": "玄幻::https://www.wanbenxs.cc/sort/1/{{page}}/\n武侠::https://www.wanbenxs.cc/sort/2/{{page}}/\n都市::https://www.wanbenxs.cc/sort/3/{{page}}/\n历史::https://www.wanbenxs.cc/sort/4/{{page}}/\n网游::https://www.wanbenxs.cc/sort/5/{{page}}/\n科幻::https://www.wanbenxs.cc/sort/6/{{page}}/\n恐怖::https://www.wanbenxs.cc/sort/7/{{page}}/\n女生::https://www.wanbenxs.cc/sort/8/{{page}}/\n其他::https://www.wanbenxs.cc/sort/9/{{page}}/",
+    "ruleExplore": {
+      "bookList": "@css:#hotcontent .item",
+      "name": "@css:dt a@text",
+      "author": "@css:.btm a@text",
+      "intro": "@css:dd@text",
+      "coverUrl": "@css:img@data-original",
+      "bookUrl": "@css:dt a@href"
+    },
+    "ruleBookInfo": {
+      "name": "@css:#info h1@text",
+      "author": "@css:#info a[href^=/author/]@text",
+      "intro": "@css:#intro@text##《.*》是.*",
+      "kind": "@css:.con_top a[href^=/sort/]@text",
+      "coverUrl": "@css:#fmimg img@data-original",
+      "lastChapter": "@css:#info a[rel=chapter]@text",
+      "tocUrl": "@css:a.chapterlist@href"
+    },
+    "ruleToc": {
+      "chapterList": "@css:#content_1 a[rel=chapter]",
+      "chapterName": "@css:dd@text",
+      "chapterUrl": "@href",
+      "nextTocUrl": "@css:#indexselect option@value"
+    },
+    "ruleContent": {
+      "content": "@css:#booktxt@text",
+      "nextContentUrl": "@css:a#next_url:matchesOwn(^下一页$)@href"
+    },
+    "lastUpdateTime": 1797164603122,
+    "comment": "// 健康度:僵尸 最后更新2024-07-01",
+    "customOrder": 26
+  },
+  {
+    "bookSourceComment": "2026-12-13 服务器抽样通过，未在 Android 复测。来源 https://github.com/luanmuc/legado-book-sources\n",
+    "bookSourceGroup": "💠 综合",
+    "bookSourceName": "开心文学",
+    "bookSourceType": 0,
+    "bookSourceUrl": "https://www.kxwx.org",
+    "customOrder": 27,
+    "enabled": true,
+    "enabledCookieJar": true,
+    "enabledExplore": false,
+    "lastUpdateTime": 1797164603122,
+    "respondTime": 4620,
+    "ruleBookInfo": {
+      "coverUrl": "[property=\"og:image\"]@content",
+      "intro": "[property=\"og:description\"]@content",
+      "kind": "[property=\"og:novel:category\"]@content"
+    },
+    "ruleContent": {
+      "content": ".mainContenr@p@text"
+    },
+    "ruleExplore": {},
+    "ruleSearch": {
+      "author": "a.2@text",
+      "bookList": ".grid@tr!0",
+      "bookUrl": "a.0@href",
+      "kind": "td.-1:-2@text",
+      "lastChapter": "a.1@text",
+      "name": "a.0@text",
+      "wordCount": "td.-3@text"
+    },
+    "ruleToc": {
+      "chapterList": "@css:.chapterNum li a:not(:contains(作者访谈))",
+      "chapterName": "text",
+      "chapterUrl": "href"
+    },
+    "searchUrl": "/search/{{key}}.html",
+    "weight": 0
+  },
+  {
+    "bookSourceGroup": "💠 综合",
+    "bookSourceName": "156中文网",
+    "bookSourceType": 0,
+    "bookSourceUrl": "https://www.156zwdd.cc",
+    "customButton": false,
+    "customOrder": 28,
+    "enabled": true,
+    "enabledCookieJar": true,
+    "enabledExplore": false,
+    "eventListener": false,
+    "header": "{\n\t\"User-Agent\": \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/117.0.5938.92 Safari/537.36\",\n\t\"Referer\": \"https://www.156zwdd.cc/\"\n}",
+    "lastUpdateTime": 1797164603126,
+    "respondTime": 12246,
+    "ruleBookInfo": {
+      "coverUrl": "id.fmimg@img@src",
+      "intro": "id.intro@tag.p.0@textNodes",
+      "lastChapter": "id.list@tag.dd.0@a@text"
+    },
+    "ruleContent": {
+      "content": "#nr@html",
+      "nextContentUrl": "@css:a.dise:matchesOwn(^下一页$)@href"
+    },
+    "ruleExplore": {},
+    "ruleSearch": {
+      "author": "class.s4@text",
+      "bookList": "class.l@li",
+      "bookUrl": "tag.a.0@href",
+      "kind": "class.s1@text##\\[|]",
+      "lastChapter": "class.s3@a@text",
+      "name": "class.s2@a@text",
+      "checkKeyWord": "你和我的倾城时光"
+    },
+    "ruleToc": {
+      "chapterList": "id.list@dd@a",
+      "chapterName": "text",
+      "chapterUrl": "href##//www.##//m."
+    },
+    "searchUrl": "Search/{{key}}",
+    "weight": 60,
+    "bookSourceComment": "2026-12-13 服务器抽样通过，未在 Android 复测。来源 https://github.com/luanmuc/legado-book-sources\n"
+  },
+  {
+    "bookSourceComment": "2026-12-13 服务器抽样通过，未在 Android 复测。来源 https://github.com/luanmuc/legado-book-sources\n",
+    "bookSourceGroup": "💠 综合",
+    "bookSourceName": "酷书阁",
+    "bookSourceType": 0,
+    "bookSourceUrl": "https://www.kushuge.com",
+    "bookUrlPattern": "",
+    "concurrentRate": "",
+    "coverDecodeJs": "",
+    "customOrder": 29,
+    "enabled": true,
+    "enabledCookieJar": false,
+    "enabledExplore": false,
+    "exploreScreen": "",
+    "exploreUrl": "[\n  {\n    \"title\": \"玄幻\",\n    \"url\": \"/list1/{{page}}.html\",\n    \"style\": {\n      \"layout_flexGrow\": 1,\n      \"layout_flexBasisPercent\": 0.4\n    }\n  },\n  {\n    \"title\": \"武侠\",\n    \"url\": \"/list2/{{page}}.html\",\n    \"style\": {\n      \"layout_flexGrow\": 1,\n      \"layout_flexBasisPercent\": 0.4\n    }\n  },\n  {\n    \"title\": \"都市\",\n    \"url\": \"/list3/{{page}}.html\",\n    \"style\": {\n      \"layout_flexGrow\": 1,\n      \"layout_flexBasisPercent\": 0.4\n    }\n  },\n  {\n    \"title\": \"历史\",\n    \"url\": \"/list4/{{page}}.html\",\n    \"style\": {\n      \"layout_flexGrow\": 1,\n      \"layout_flexBasisPercent\": 0.4\n    }\n  },\n  {\n    \"title\": \"网游\",\n    \"url\": \"/list5/{{page}}.html\",\n    \"style\": {\n      \"layout_flexGrow\": 1,\n      \"layout_flexBasisPercent\": 0.4\n    }\n  },\n  {\n    \"title\": \"科幻\",\n    \"url\": \"/list6/{{page}}.html\",\n    \"style\": {\n      \"layout_flexGrow\": 1,\n      \"layout_flexBasisPercent\": 0.4\n    }\n  },\n  {\n    \"title\": \"言情\",\n    \"url\": \"/list7/{{page}}.html\",\n    \"style\": {\n      \"layout_flexGrow\": 1,\n      \"layout_flexBasisPercent\": 0.4\n    }\n  },\n  {\n    \"title\": \"其他\",\n    \"url\": \"/list8/{{page}}.html\",\n    \"style\": {\n      \"layout_flexGrow\": 1,\n      \"layout_flexBasisPercent\": 0.4\n    }\n  }\n]",
+    "header": "{\"User-Agent\":\"Mozilla/5.0 (Linux; U; Android 13; zh-Hans-CN; PFJM10 Build/TP1A.220905.001) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/135.0.4896.58 Quark/6.13.6.581 Mobile Safari/537.36\",\"Accept-Language\":\"zh-CN,zh;q=0.9,en-US;q=0.8,en;q=0.7\"}",
+    "lastUpdateTime": 1797164603129,
+    "loginCheckJs": "",
+    "loginUi": "",
+    "loginUrl": "",
+    "respondTime": 8417,
+    "ruleBookInfo": {
+      "author": "[property=\"og:novel:author\"]@content",
+      "canReName": "",
+      "coverUrl": "[property=\"og:image\"]@content",
+      "init": "",
+      "intro": "[property=\"og:description\"]@content",
+      "kind": "[property~=category|status|update_time]@content",
+      "lastChapter": "[property~=las?test_chapter_name]@content",
+      "name": "[property=\"og:novel:book_name\"]@content",
+      "tocUrl": "",
+      "wordCount": ""
+    },
+    "ruleContent": {
+      "content": "article@html##第\\(\\d+\\/\\d+\\)页",
+      "imageStyle": "",
+      "nextContentUrl": "text.下一@href\n@js:\nvar next=/_\\d+\\.html/.test(result) ? result : '';\nnext;",
+      "replaceRegex": "",
+      "sourceRegex": "",
+      "webJs": ""
+    },
+    "ruleExplore": {
+      "author": "",
+      "bookList": "",
+      "bookUrl": "",
+      "coverUrl": "",
+      "intro": "",
+      "kind": "",
+      "lastChapter": "",
+      "name": "",
+      "wordCount": ""
+    },
+    "ruleSearch": {
+      "author": "span.0@text",
+      "bookList": ".col-md-6@dl",
+      "bookUrl": "a.0@href",
+      "coverUrl": "img@src",
+      "intro": "",
+      "kind": "{{@a.1@text##\\[(.*)\\].*##$1}}\n{{@dd.2:3##状态：?:?|更新时间：?:?}}",
+      "lastChapter": "a.2@text",
+      "name": "a.1@text##\\[.*\\](.*)##$1",
+      "wordCount": ""
+    },
+    "ruleToc": {
+      "chapterList": ".book_list2@ul@li@a",
+      "chapterName": "text",
+      "chapterUrl": "href",
+      "isVip": "",
+      "isVolume": "",
+      "nextTocUrl": ".page-link.0@text##\\d+\\/(\\d+)##$1\n@js:\nres = JSON.parse(result)\nlist = [];\nfor (var i = 2; i <= res; i++) {\n\tlist.push(baseUrl.replace(/\\/$/,\"/index_\" + i + \".html\")); \n}\nlist;",
+      "updateTime": ""
+    },
+    "searchUrl": "/search.php?q={{key}}&p={{page}}",
+    "variableComment": "",
+    "weight": 1
+  },
+  {
+    "bookSourceComment": "2026-12-13 服务器抽样通过，未在 Android 复测。来源 https://github.com/luanmuc/legado-book-sources\n",
+    "bookSourceGroup": "💰 正版,⭐️ API",
+    "bookSourceName": "菠萝包轻小说",
+    "bookSourceType": 0,
+    "bookSourceUrl": "https://minipapi.sfacg.com",
+    "bookUrlPattern": "",
+    "concurrentRate": "",
+    "coverDecodeJs": "",
+    "customOrder": 30,
+    "enabled": true,
+    "enabledCookieJar": true,
+    "enabledExplore": false,
+    "exploreScreen": "",
+    "exploreUrl": "魔幻::https://api.sfacg.com/novels/21/sysTags/novels?sort=latest&systagids=&isfree=both&isfinish=both&updatedays=-1&charcountbegin=0&charcountend=0&page={{page - 1}}&size=20&expand=typeName,tags,discount,discountExpireDate\n玄幻::https://api.sfacg.com/novels/22/sysTags/novels?sort=latest&systagids=&isfree=both&isfinish=both&updatedays=-1&charcountbegin=0&charcountend=0&page={{page - 1}}&size=20&expand=typeName,tags,discount,discountExpireDate\n古风::https://api.sfacg.com/novels/23/sysTags/novels?sort=latest&systagids=&isfree=both&isfinish=both&updatedays=-1&charcountbegin=0&charcountend=0&page={{page - 1}}&size=20&expand=typeName,tags,discount,discountExpireDate\n科幻::https://api.sfacg.com/novels/24/sysTags/novels?sort=latest&systagids=&isfree=both&isfinish=both&updatedays=-1&charcountbegin=0&charcountend=0&page={{page - 1}}&size=20&expand=typeName,tags,discount,discountExpireDate\n校园::https://api.sfacg.com/novels/25/sysTags/novels?sort=latest&systagids=&isfree=both&isfinish=both&updatedays=-1&charcountbegin=0&charcountend=0&page={{page - 1}}&size=20&expand=typeName,tags,discount,discountExpireDate\n都市::https://api.sfacg.com/novels/26/sysTags/novels?sort=latest&systagids=&isfree=both&isfinish=both&updatedays=-1&charcountbegin=0&charcountend=0&page={{page - 1}}&size=20&expand=typeName,tags,discount,discountExpireDate\n游戏::https://api.sfacg.com/novels/27/sysTags/novels?sort=latest&systagids=&isfree=both&isfinish=both&updatedays=-1&charcountbegin=0&charcountend=0&page={{page - 1}}&size=20&expand=typeName,tags,discount,discountExpireDate\n悬疑::https://api.sfacg.com/novels/28/sysTags/novels?sort=latest&systagids=&isfree=both&isfinish=both&updatedays=-1&charcountbegin=0&charcountend=0&page={{page - 1}}&size=20&expand=typeName,tags,discount,discountExpireDate",
+    "header": "{\"content-type\":\"application/json\",\"sf-minip-info\":\"minip_novel/1.0.70(android;10)/wxmp\"}",
+    "lastUpdateTime": 1797164603135,
+    "loginCheckJs": "",
+    "loginUi": "",
+    "loginUrl": "",
+    "respondTime": 14902,
+    "ruleBookInfo": {
+      "author": "$.data.authorName",
+      "canReName": "",
+      "coverUrl": "$.data.novelCover",
+      "init": "",
+      "intro": "$.data.expand.intro",
+      "kind": "$.data.typeName",
+      "lastChapter": "$.data.expand.latestChapter.title",
+      "name": "$.data.novelName",
+      "tocUrl": "https://minipapi.sfacg.com/pas/mpapi/novels/{{$.data.novelId}}/dirs",
+      "wordCount": "$.data.charCount"
+    },
+    "ruleContent": {
+      "content": "$.data.expand.content",
+      "imageStyle": "",
+      "nextContentUrl": "",
+      "replaceRegex": "",
+      "sourceRegex": "",
+      "webJs": ""
+    },
+    "ruleExplore": {
+      "author": "$.authorName",
+      "bookList": "$.data",
+      "bookUrl": "https://minipapi.sfacg.com/pas/mpapi/novels/{{$.novelId}}?expand=latestchapter,chapterCount,typeName,intro,fav,ticket,pointCount,tags,sysTags,signlevel,discount,discountExpireDate,totalNeedFireMoney,originTotalNeedFireMoney",
+      "coverUrl": "$.novelCover",
+      "intro": "",
+      "kind": "$.expand.typeName",
+      "lastChapter": "",
+      "name": "$.novelName",
+      "wordCount": "$.charCount"
+    },
+    "ruleSearch": {
+      "author": "$.AuthorName",
+      "bookList": "$.Novels",
+      "bookUrl": "https://minipapi.sfacg.com/pas/mpapi/novels/{{$.NovelID}}?expand=latestchapter,chapterCount,typeName,intro,fav,ticket,pointCount,tags,sysTags,signlevel,discount,discountExpireDate,totalNeedFireMoney,originTotalNeedFireMoney",
+      "coverUrl": "https://rs.sfacg.com/web/novel/images/NovelCover/Big/{{$.NovelCover}}",
+      "intro": "",
+      "kind": "$.TypeName",
+      "lastChapter": "",
+      "name": "$.NovelName",
+      "wordCount": ""
+    },
+    "ruleToc": {
+      "chapterList": "$.data.volumeList[*].chapterList[*]",
+      "chapterName": "$.title",
+      "chapterUrl": "https://minipapi.sfacg.com/pas/mpapi/Chaps/{{$.chapId}}?expand=content,needFireMoney,originNeedFireMoney,tsukkomi&autoOrder=false",
+      "isVip": "$.isVip",
+      "isVolume": "",
+      "nextTocUrl": "",
+      "updateTime": "$.updateTime"
+    },
+    "searchUrl": "https://m.sfacg.com/API/HTML5.ashx?op=search&keyword={{key}}",
+    "variableComment": "",
+    "weight": 1
   }
 ]

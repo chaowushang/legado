@@ -2148,50 +2148,6 @@
     "concurrentRate": "1500"
   },
   {
-    "bookSourceGroup": "🎉 精选",
-    "bookSourceName": "酷书阁小说网",
-    "bookSourceType": 0,
-    "bookSourceUrl": "https://www.kushuge.com",
-    "customOrder": 15,
-    "enabled": false,
-    "enabledCookieJar": false,
-    "enabledExplore": false,
-    "header": "{\"User-Agent\":\"Mozilla/5.0 (Linux; U; Android 13; zh-Hans-CN; PFJM10 Build/TP1A.220905.001) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/135.0.4896.58 Quark/6.13.6.581 Mobile Safari/537.36\",\"Accept-Language\":\"zh-CN,zh;q=0.9,en-US;q=0.8,en;q=0.7\"}",
-    "lastUpdateTime": 1791720955653,
-    "respondTime": 3566,
-    "ruleBookInfo": {
-      "author": "[property=\"og:novel:author\"]@content",
-      "coverUrl": "[property=\"og:image\"]@content",
-      "intro": "[property=\"og:description\"]@content",
-      "kind": "[property~=category|status|update_time]@content",
-      "lastChapter": "[property~=las?test_chapter_name]@content",
-      "name": "[property=\"og:novel:book_name\"]@content"
-    },
-    "ruleContent": {
-      "content": "article@html##第\\(\\d+\\/\\d+\\)页",
-      "nextContentUrl": ""
-    },
-    "ruleSearch": {
-      "author": "span.0@text",
-      "bookList": ".col-md-6@dl",
-      "bookUrl": "a.0@href",
-      "coverUrl": "img@src",
-      "kind": "{{@a.1@text##\\[(.*)\\].*##$1}}\n{{@dd.2:3##状态：?:?|更新时间：?:?}}",
-      "lastChapter": "a.2@text",
-      "name": "a.1@text##\\[.*\\](.*)##$1"
-    },
-    "ruleToc": {
-      "chapterList": ".book_list2@ul@li@a",
-      "chapterName": "text",
-      "chapterUrl": "href",
-      "nextTocUrl": ".page-link.0@text##\\d+\\/(\\d+)##$1\n@js:\nres = JSON.parse(result)\nlist = [];\nfor (var i = 2; i <= res; i++) {\n\tlist.push(baseUrl.replace(/\\/$/,\"/index_\" + i + \".html\")); \n}\nlist;"
-    },
-    "searchUrl": "/search.php?q={{key}}&p={{page}}",
-    "weight": 0,
-    "bookSourceComment": "2026-10-20最新复测未完成全部验证，暂退出主合集，不认定永久失效。\n2026-10-11：服务器搜索、详情、目录及两个不同章节抽测；用户于2026-10-11确认本版全部通过阅读App 3.25内校验。\n原备注：2026-09-24 服务器规则引擎抽样验证：搜索、详情、目录及两个章节。尚未在 Android 阅读客户端实测；免费公开章节，不保证所有书籍或付费章节。",
-    "concurrentRate": "1500"
-  },
-  {
     "bookSourceComment": "2026-10-20最新复测未完成全部验证，暂退出主合集，不认定永久失效。\n2026-10-11：服务器搜索、详情、目录及两个不同章节抽测；用户于2026-10-11确认本版全部通过阅读App 3.25内校验。\n原备注：2026-09-24 服务器规则引擎抽样验证：搜索、详情、目录及两个章节。尚未在 Android 阅读客户端实测；免费公开章节，不保证所有书籍或付费章节。",
     "bookSourceGroup": "💐 女频",
     "bookSourceName": "思兔阅读",

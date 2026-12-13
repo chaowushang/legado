@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-23T11:32:13.156Z",
+  "generatedAt": "2026-12-13T12:23:23.004Z",
   "notice": "规则来源与原作者归属保留于原链接。本仓库整理与修订规则，不收录小说正文，不对第三方规则授予新许可。",
   "sources": [
     {
@@ -638,6 +638,105 @@
       "upstreamFileSha256": "0f2a1564bcd9a55ae5f9ac0e409a2bb0becd3e1bbedc5128fba71f1df8377571",
       "originalCandidateIndex": 223,
       "originalCommentsPreserved": true
+    },
+    {
+      "name": "就爱读小说网",
+      "url": "https://m.w2dxs.net",
+      "active": true,
+      "upstream": "https://raw.githubusercontent.com/luanmuc/legado-book-sources/main/books.json",
+      "upstreamFileSha256": "657fd17c2bf106baf04ffe48909a48ef21bce776d1b32a48b4108830f7355ac2",
+      "originalCandidateIndex": 750,
+      "originalName": "就爱读小4",
+      "fix": null,
+      "checkedAt": "2026-12-13T12:15:55.988Z"
+    },
+    {
+      "name": "御宅屋",
+      "url": "https://m.ibbxs.com/",
+      "active": true,
+      "upstream": "https://raw.githubusercontent.com/luanmuc/legado-book-sources/main/books.json",
+      "upstreamFileSha256": "657fd17c2bf106baf04ffe48909a48ef21bce776d1b32a48b4108830f7355ac2",
+      "originalCandidateIndex": 800,
+      "originalName": "御宅屋书3",
+      "fix": null,
+      "checkedAt": "2026-12-13T12:16:28.161Z"
+    },
+    {
+      "name": "吉内斯小说",
+      "url": "https://www.jnsxs.com",
+      "active": true,
+      "upstream": "https://raw.githubusercontent.com/luanmuc/legado-book-sources/main/books.json",
+      "upstreamFileSha256": "657fd17c2bf106baf04ffe48909a48ef21bce776d1b32a48b4108830f7355ac2",
+      "originalCandidateIndex": 533,
+      "originalName": "吉内斯小",
+      "fix": null,
+      "checkedAt": "2026-12-13T12:16:06.173Z"
+    },
+    {
+      "name": "壁落小说",
+      "url": "https://wap.biquluo.la/",
+      "active": true,
+      "upstream": "https://raw.githubusercontent.com/luanmuc/legado-book-sources/main/books.json",
+      "upstreamFileSha256": "657fd17c2bf106baf04ffe48909a48ef21bce776d1b32a48b4108830f7355ac2",
+      "originalCandidateIndex": 587,
+      "originalName": "壁落小说2",
+      "fix": null,
+      "checkedAt": "2026-12-13T12:16:57.060Z"
+    },
+    {
+      "name": "全本小说网（wanbenxs.cc）",
+      "url": "https://www.wanbenxs.cc",
+      "active": true,
+      "upstream": "https://raw.githubusercontent.com/luanmuc/legado-book-sources/main/books.json",
+      "upstreamFileSha256": "657fd17c2bf106baf04ffe48909a48ef21bce776d1b32a48b4108830f7355ac2",
+      "originalCandidateIndex": 465,
+      "originalName": "全本小说21",
+      "fix": "按正文容器和同章下一页提取",
+      "checkedAt": "2026-12-13T12:16:28.556Z"
+    },
+    {
+      "name": "开心文学",
+      "url": "https://www.kxwx.org",
+      "active": true,
+      "upstream": "https://raw.githubusercontent.com/luanmuc/legado-book-sources/main/books.json",
+      "upstreamFileSha256": "657fd17c2bf106baf04ffe48909a48ef21bce776d1b32a48b4108830f7355ac2",
+      "originalCandidateIndex": 780,
+      "originalName": "开心文学2",
+      "fix": "排除作者访谈",
+      "checkedAt": "2026-12-13T12:18:11.327Z"
+    },
+    {
+      "name": "156中文网",
+      "url": "https://www.156zwdd.cc",
+      "active": true,
+      "upstream": "https://raw.githubusercontent.com/luanmuc/legado-book-sources/main/books.json",
+      "upstreamFileSha256": "657fd17c2bf106baf04ffe48909a48ef21bce776d1b32a48b4108830f7355ac2",
+      "originalCandidateIndex": 584,
+      "originalName": "基本中文3",
+      "fix": "补充同章分页规则并指定抽检书名",
+      "checkedAt": "2026-12-13T12:20:47.140Z"
+    },
+    {
+      "name": "酷书阁",
+      "url": "https://www.kushuge.com",
+      "active": true,
+      "upstream": "https://raw.githubusercontent.com/luanmuc/legado-book-sources/main/books.json",
+      "upstreamFileSha256": "657fd17c2bf106baf04ffe48909a48ef21bce776d1b32a48b4108830f7355ac2",
+      "originalCandidateIndex": 1486,
+      "originalName": "酷书阁小",
+      "fix": null,
+      "checkedAt": "2026-12-13T12:20:36.742Z"
+    },
+    {
+      "name": "菠萝包轻小说",
+      "url": "https://minipapi.sfacg.com",
+      "active": true,
+      "upstream": "https://raw.githubusercontent.com/luanmuc/legado-book-sources/main/books.json",
+      "upstreamFileSha256": "657fd17c2bf106baf04ffe48909a48ef21bce776d1b32a48b4108830f7355ac2",
+      "originalCandidateIndex": 1461,
+      "originalName": "轻小说小",
+      "fix": "移除固定认证头，重测公开内容",
+      "checkedAt": "2026-12-13T12:23:04.103Z"
     }
   ],
   "additionalRepositoriesReviewed": [
